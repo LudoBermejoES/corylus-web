@@ -116,8 +116,9 @@ VIDEOS = {
     "writing":    {"en": ("jqCa2NjBkWo", "1:42"), "es": ("AQ-8G3jMrxM", "2:03")},
     "languages":  {"es": ("LZ2FLWUHbE4", "2:30")},
     "read-aloud": {"en": ("ZA-lxCCVUzM", "1:00"), "es": ("QPjC2yXTsQk", "1:08")},
-    "extras":     {"en": ("gES1MkVjSfg", "2:38"), "es": ("tGTEv6_iLpo", "3:16")},
-    "assistant-use": {"en": ("bvnpAH46VKI", "2:05"), "es": ("i_W1yQqplP8", "2:36")},
+    "extras":     {"en": ("reRzB5OsC2Y", "2:46"), "es": ("M-Y-_h1ZdfQ", "3:25")},
+    "assistant-use": {"en": ("C9iUw1WZTVc", "2:12"), "es": ("kaFTb2OL7vU", "2:45")},
+    "companion":  {"en": ("HQnFPJob0l8", "3:09"), "es": ("2XpHGRpNxyM", "3:55")},
     "diagnostics": {"en": ("scp84f3GiLs", "2:11"), "es": ("2ihtHwCQP_4", "2:36")},
 }
 PLAYLIST = {"en": "PLM2yuZIkkOv4", "es": "PLAx-paBq5bo8"}
@@ -128,7 +129,8 @@ EN_SPANISH_VIDEO = "LZ2FLWUHbE4"  # linked, not embedded, from the English "lang
 TOUR_VIDEOS = [("hero", "hero-video"), ("safety", "safety"), ("structure", "structure"),
                ("revise", "revise"), ("bible", "bible"), ("environment", "environment"),
                ("finish", "finish"), ("writing", "writing"), ("languages", "languages"),
-               ("read-aloud", "read-aloud"), ("extras", "extras"), ("assistant-use", "assistant-use"), ("diagnostics", "diagnostics")]
+               ("read-aloud", "read-aloud"), ("extras", "extras"), ("assistant-use", "assistant-use"), ("diagnostics", "diagnostics"),
+               ("companion", "companion")]
 GALLERY = "https://ludobermejoes.github.io/corylus-distractionfree-wallpaper"
 
 STRINGS = {
@@ -228,9 +230,10 @@ STRINGS = {
             "environment": ("Just you and the text", "Distraction-free mode, a background from the gallery with a video playing behind the page, ambient sounds, focus mode and themes. Escape brings everything back."),
             "safety": ("Four ways to lose a book", "Four failures, from the app disappearing to a dead computer, and what is still on your disk after each one."),
             "finish": ("Compile", "The book put back together in Binder order and exported to Word, PDF or EPUB, inside Corylus, with nothing else to install."),
-            "assistant-use": ("Ask the assistant", "Ask the assistant in plain words, in its panel or through the companion, which the video still calls the mascot. It splits the editor, counts your words, finds the chapters that mention a name and shows you what a chapter says. Anything that would change your text stops and asks you first."),
+            "assistant-use": ("Ask the assistant", "Ask the assistant in plain words, in its panel or through the companion. It splits the editor, counts your words, finds the chapters that mention a name and shows you what a chapter says. Anything that would change your text stops and asks you first."),
             "extras": ("The optional AI parts", "The assistant that runs on your computer, and how an AI app such as Claude connects to a project, with a permission you set per project. Both stay off until you install them."),
             "support": ("Workshop diary 3: the video that stopped on its last frame", "From 1.94 to 1.96.2. The video behind the page in distraction-free mode could freeze, or stop on its last frame. It took three releases to catch."),
+            "companion": ("Your companion", "The six companions, each shown with a portrait and a sample line before you download anything. Then how yours stays quiet while you write, and how it takes you through what your checks found while you revise."),
             "diagnostics": ("Send diagnostics", "How to tell Corylus what went wrong: what a report carries, what it never carries, and what happens when it cannot be sent."),
         },
         "diagnostics_h": "When something goes wrong",
@@ -330,7 +333,7 @@ STRINGS = {
                        "Pick a colour theme for the window, among them Nord, Solarized, Dracula and two high-contrast ones, and a separate page colour: white, sepia, parchment or night. Typography presets set the font, spacing and indents, from modern block paragraphs to a double-spaced manuscript for submissions, and you can make your own. None of this changes your files.",
                        "A chapter shown in a different colour theme."),
             "companion": ("A companion, if you want one",
-                          "The companion is Ogam, a character with twelve animated expressions, in a small window of its own. It is a separate download from Settings → Companion, and it works without the assistant. It stays quiet while you write and speaks at natural pauses: when you reach your target, after a long pause, when you come back to a project, or when a backup, a sync or an export fails. While you revise, it can show you what your enabled checks found and take you to each place. For spelling, grammar, synonyms and double spaces it shows the fix before and after. It never changes your text on its own; pick a fix and you can undo it. “Why?” tells you why it spoke, and “Less of this” or “Don’t mention this again” make it quieter, never louder. It runs on your computer, and its comments come from counts and from what your checks found, never from reading your text."),
+                          "Six characters can keep you company in a small window of their own: Ogam, Cob, Quoth, Fintan, Maud and Dormy. Settings → Companion shows the whole cast before you download anything, with a portrait, a sample line and the download size. Your companion stays quiet while you write and speaks at natural pauses. Now and then it offers a next step, such as a snapshot, and nothing happens until you click. “Presence only” keeps it reacting to your work without ever commenting. While you revise, it can take you to what your enabled checks found; for spelling, grammar, synonyms and double spaces it shows the fix and applies it only if you choose it, as one step you can undo. It never changes your text on its own, and it works without the assistant."),
             "snapshots": ("Snapshots",
                           "While you work on a chapter, Corylus keeps a copy of it every ten minutes, and you can take one yourself at any moment and give it a name. Compare any two to see what changed, or go back to one. Each snapshot is a plain text file inside the project.",
                           "The Snapshots panel: a list of saved versions of a chapter, and two of them compared with the changes marked."),
@@ -487,9 +490,10 @@ STRINGS = {
             "safety": ("Cuatro formas de perder un libro", "Cuatro fallos, desde que el programa desaparece hasta que el ordenador se muere, y lo que sigue en tu disco después de cada uno."),
             "finish": ("Compilar", "Las piezas juntas otra vez en el orden de la Carpeta y exportadas a Word, PDF o EPUB, dentro de Corylus y sin instalar nada más."),
             "languages": ("En español", "Repeticiones contadas por la raíz, rima consonante y asonante, comillas angulares y comprobaciones que solo existen en español."),
-            "assistant-use": ("Pregúntale al asistente", "Pídele cosas al asistente con tus propias palabras, en su panel o a través de tu acompañante, que en el vídeo aún se llama mascota. Divide el editor, cuenta cuántas palabras llevas, te dice en qué capítulos sale un nombre y te enseña qué dice un capítulo. Todo lo que cambiaría tu texto se detiene y te pregunta antes."),
+            "assistant-use": ("Pregúntale al asistente", "Pídele cosas al asistente con tus propias palabras, en su panel o a través de tu acompañante. Divide el editor, cuenta cuántas palabras llevas, te dice en qué capítulos sale un nombre y te enseña qué dice un capítulo. Todo lo que cambiaría tu texto se detiene y te pregunta antes."),
             "extras": ("Las partes opcionales con IA", "El asistente que funciona en tu ordenador, y cómo se conecta a un proyecto una aplicación de IA como Claude, con el permiso que tú das proyecto a proyecto. Las dos están apagadas hasta que las instalas."),
             "support": ("Diario de taller 3: el vídeo parado en su último fotograma", "De la 1.94 a la 1.96.2. El vídeo de detrás de la página en el modo sin distracciones podía congelarse, o quedarse en su último fotograma. Atraparlo costó tres versiones."),
+            "companion": ("Tu acompañante", "Los seis acompañantes, cada uno con su retrato y una frase suya antes de descargar nada. Después, cómo el tuyo calla mientras escribes y cómo te lleva por lo que encontraron tus comprobaciones mientras revisas."),
             "diagnostics": ("Enviar diagnóstico", "Cómo contarle a Corylus qué ha fallado: qué lleva un informe, qué no lleva nunca y qué pasa cuando no se puede enviar."),
         },
         "diagnostics_h": "Cuando algo falla",
@@ -590,7 +594,7 @@ STRINGS = {
                        "Elige un tema de color para la ventana, entre ellos Nord, Solarized, Dracula y dos de alto contraste, y aparte un color de página: blanco, sepia, pergamino o noche. Los estilos de tipografía fijan la letra, el interlineado y las sangrías, desde párrafos modernos en bloque hasta un manuscrito a doble espacio para enviar a editoriales, y puedes crear los tuyos. Nada de esto cambia tus archivos.",
                        "Un capítulo con otro tema de color."),
             "companion": ("Un acompañante, si quieres",
-                          "Tu acompañante es Ogam, un personaje con doce expresiones animadas que vive en una ventanita propia. Se descarga aparte, desde Ajustes → Acompañante, y funciona sin el asistente. Calla mientras escribes y habla en las pausas naturales: al llegar a tu objetivo, tras una pausa larga, al volver a un proyecto o cuando falla una copia de seguridad, una sincronización o una exportación. Mientras revisas, puede enseñarte lo que encontraron las comprobaciones que tienes activas y llevarte a cada sitio. Para ortografía, gramática, sinónimos y espacios dobles te enseña el cambio antes y después. Nunca cambia tu texto por su cuenta; elige un cambio y puedes deshacerlo. «¿Por qué?» te dice por qué habló, y «Menos de esto» o «No me lo menciones más» lo hacen más callado, nunca más hablador. Funciona en tu ordenador, y sus comentarios salen de recuentos y de lo que encontraron tus comprobaciones, nunca de leer tu texto."),
+                          "Seis personajes pueden hacerte compañía en una ventanita propia: Ogam, Avellana, Tinta, Fintán, Matilde y Muscardino. Ajustes → Acompañante te enseña a todo el elenco antes de descargar nada, con su retrato, una frase de ejemplo y el tamaño de la descarga. Tu acompañante calla mientras escribes y habla en las pausas naturales. De vez en cuando te propone un siguiente paso, como una instantánea, y no pasa nada hasta que haces clic. Con «Solo presencia» sigue reaccionando a tu trabajo, pero no comenta nunca. Mientras revisas, puede llevarte a lo que encontraron las comprobaciones que tienes activas; para ortografía, gramática, sinónimos y espacios dobles te enseña el cambio y solo lo aplica si lo eliges, en un paso que puedes deshacer. Nunca cambia tu texto por su cuenta, y funciona sin el asistente."),
             "snapshots": ("Instantáneas",
                           "Mientras trabajas en un capítulo, Corylus guarda una copia cada diez minutos, y tú puedes sacar una cuando quieras y ponerle nombre. Compara dos cualesquiera para ver qué cambió, o vuelve a una. Cada instantánea es un archivo de texto normal dentro del proyecto.",
                           "El panel Instantáneas: una lista de versiones guardadas de un capítulo y dos de ellas comparadas, con los cambios marcados."),
@@ -826,6 +830,8 @@ def tour(t, p):
         vid = video(t, p, gid)
         if gid == "extras":  # the introduction first, then the assistant in daily use
             vid += f'<div id="assistant-use">{video(t, p, "assistant-use")}</div>'
+        if gid == "environment":  # the companion card sits in this group
+            vid += f'<div id="companion">{video(t, p, "companion")}</div>'
         if gid == "languages" and t["lang"] == "en":
             vid = (f'<p class="video-more"><a href="https://youtu.be/{EN_SPANISH_VIDEO}" rel="noopener">'
                    f'{esc(t["es_video_link"])}</a></p>')
