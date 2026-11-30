@@ -1,11 +1,11 @@
 {
-  "version": "1.107.1",
-  "notes": "Every companion now shows whole, nothing cut off: Ogam's hair, Cob's ears, Fintan's jar, Maud's cap and Dormy's tail. The companion is drawn larger, so faces stay about the same size. Settings → Companion offers an Update for the new packs.\n\nThe companion's window now grows to fit its speech bubble, so a bubble with its menu or a list of fixes open is no longer cut off at the top, and the window stays in its corner when it changes size.\n\nChoosing a companion right after switching it on now always takes effect; before, a choice made while the window was still opening could be ignored.\n\nmacOS: Corylus is not notarized yet, so Gatekeeper may say the app cannot be opened because the developer cannot be verified. Right-click (or Control-click) Corylus.app, choose Open, then Open again. Only needed once per downloaded copy.",
-  "pub_date": "2026-11-30T09:02:39Z",
+  "version": "1.108.0",
+  "notes": "Settings → General → Updates now lets you choose between Stable and Experimental updates. Experimental builds arrive first, for testing, and may have bugs; stable stays the default. Corylus can't go back to an older version, so switching back to Stable waits for the next stable update.\n\nImporting a Scrivener project keeps its paragraphs; before, the text of each document could arrive as one long block.\n\nmacOS: Corylus is not notarized yet, so Gatekeeper may say the app cannot be opened because the developer cannot be verified. Right-click (or Control-click) Corylus.app, choose Open, then Open again. Only needed once per downloaded copy.",
+  "pub_date": "2026-11-30T10:46:04Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzQybEVPYUJHMWNrUm05SXkvL1ZpMmxoYkRZei9iem1wQzVpWDB4cFR3NUYzeG5xTVQ0RDl2Z2RlVkF2V1FycE0wekVkQk1zNUtxUFZFM2FpelNwb3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI5MzUzCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDcuMQpqbW1MUTBtTnA5Qkh5TlpDRkZzKy9CNVA3VXUyRnRJN0lNVmZyR0gzejlFaDRCcTdDdWZEKzVNK0tqakJUTVlXbnhDQWxlaDlJcFpvaDFTbUNidVZCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.107.1_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzdVeVdUQnA3VllFdkM5d0dXOEVQOXkwQ0k2cmJCOGEvNWEzMWxQcW0ySXN3T3RuK0FtREZSZWpBRjRvT21HSHowUlJQVTdIblVsdHg3d0NaODc3Wnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM1NTU4CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDguMApBSkRTRnZzL1MrU01nMnBybzhxakdaaXNCYTdwN0RLNGNwRmYxSjA1bkRUZWh2S1haeWRyaGZFYWd6aCtCRWwxTysyc2lLWjd4aGFaT1crQmFqaVREUT09Cg==",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.108.0_aarch64.app.tar.gz"
     }
   }
 }
