@@ -174,6 +174,8 @@ STRINGS = {
         "dl_mac": "Download for Mac",
         "dl_win": "Download for Windows",
         "dl_ver": "version",
+        "dl_experimental": "Try the experimental build ({version})",
+        "dl_experimental_note": "Experimental builds come out before the stable release and may have bugs. Corylus can't go back to an older version, so once you install one it stays until the stable release catches up.",
         "dl_mobile": (
             "Corylus already runs on iPhone, iPad and Android: the same app, opening the same "
             "project folders. I can't hand those versions out yet, because the App Store and "
@@ -432,6 +434,8 @@ STRINGS = {
         "dl_mac": "Descargar para Mac",
         "dl_win": "Descargar para Windows",
         "dl_ver": "versión",
+        "dl_experimental": "Prueba la versión experimental ({version})",
+        "dl_experimental_note": "Las versiones experimentales salen antes que la estable y pueden tener fallos. Corylus no puede volver a una versión anterior: si instalas una, se queda hasta que la estable la alcance.",
         "dl_mobile": (
             "Corylus ya funciona en iPhone, iPad y Android: la misma aplicación, abriendo las "
             "mismas carpetas de proyecto. Todavía no puedo repartir esas versiones, porque la "
@@ -986,6 +990,11 @@ def page(t):
         <a class="btn ghost" id="dl-win" href="{RELEASES_RAW}/Corylus_{FALLBACK['win']}_x64-setup.exe">
           {esc(t['dl_win'])} <span class="ver" data-ver-label="{esc(t['dl_ver'])}">{esc(t['dl_ver'])} {FALLBACK['win']}</span>
         </a>
+      </p>
+      <p class="note experimental" id="dl-exp" hidden>
+        <a id="dl-mac-exp" href="{RELEASES_RAW}" data-platform="Mac" data-label="{esc(t['dl_experimental'])}" hidden></a>
+        <a id="dl-win-exp" href="{RELEASES_RAW}" data-platform="Windows" data-label="{esc(t['dl_experimental'])}" hidden></a>
+        <span>{esc(t['dl_experimental_note'])}</span>
       </p>
       <p class="note">{esc(t['hero_note'])}</p>
       {kofi_hero}

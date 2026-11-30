@@ -8,17 +8,41 @@
   "use strict";
   var RAW = "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main";
   var TARGETS = [
-    { id: "dl-mac", manifest: "latest-darwin-aarch64.json", file: function (v) { return "Corylus_" + v + "_aarch64.dmg"; } },
-    { id: "dl-win", manifest: "latest-windows-x86_64.json", file: function (v) { return "Corylus_" + v + "_x64-setup.exe"; } }
+    { id: "dl-mac", exp: "dl-mac-exp", manifest: "latest-darwin-aarch64.json", expManifest: "latest-experimental-darwin-aarch64.json", file: function (v) { return "Corylus_" + v + "_aarch64.dmg"; } },
+    { id: "dl-win", exp: "dl-win-exp", manifest: "latest-windows-x86_64.json", expManifest: "latest-experimental-windows-x86_64.json", file: function (v) { return "Corylus_" + v + "_x64-setup.exe"; } }
   ];
+
+  function plain(m) { return !!m && typeof m.version === "string" && /^\d+\.\d+\.\d+$/.test(m.version); }
+  function newer(a, b) {
+    var x = a.split(".").map(Number), y = b.split(".").map(Number);
+    for (var i = 0; i < 3; i++) if (x[i] !== y[i]) return x[i] > y[i];
+    return false;
+  }
+  function get(name) {
+    return fetch(RAW + "/" + name, { cache: "no-cache" })
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); });
+  }
 
   TARGETS.forEach(function (t) {
     var el = document.getElementById(t.id);
     if (!el) return;
-    fetch(RAW + "/" + t.manifest, { cache: "no-cache" })
-      .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+    var stable = get(t.manifest);
+    // The experimental link shows only when that build is plain X.Y.Z and ahead
+    // of stable; an error or a missing manifest leaves it hidden.
+    var link = document.getElementById(t.exp), box = document.getElementById("dl-exp");
+    if (link && box) {
+      Promise.all([stable, get(t.expManifest)]).then(function (r) {
+        if (!plain(r[0]) || !plain(r[1]) || !newer(r[1].version, r[0].version)) return;
+        link.href = RAW + "/" + t.file(r[1].version);
+        link.textContent = link.getAttribute("data-platform") + ": " +
+          link.getAttribute("data-label").replace("{version}", r[1].version);
+        link.hidden = false;
+        box.hidden = false;
+      }).catch(function () { /* stays hidden */ });
+    }
+    stable
       .then(function (m) {
-        if (!m || typeof m.version !== "string" || !/^\d+\.\d+\.\d+$/.test(m.version)) return;
+        if (!plain(m)) return;
         el.href = RAW + "/" + t.file(m.version);
         var ver = el.querySelector(".ver");
         if (ver) ver.textContent = ver.getAttribute("data-ver-label") + " " + m.version;
