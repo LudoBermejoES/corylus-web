@@ -116,9 +116,9 @@ VIDEOS = {
     "writing":    {"en": ("jqCa2NjBkWo", "1:42"), "es": ("AQ-8G3jMrxM", "2:03")},
     "languages":  {"es": ("LZ2FLWUHbE4", "2:30")},
     "read-aloud": {"en": ("ZA-lxCCVUzM", "1:00"), "es": ("QPjC2yXTsQk", "1:08")},
-    "extras":     {"en": ("reRzB5OsC2Y", "2:46"), "es": ("M-Y-_h1ZdfQ", "3:25")},
-    "assistant-use": {"en": ("C9iUw1WZTVc", "2:12"), "es": ("kaFTb2OL7vU", "2:45")},
-    "companion":  {"en": ("HQnFPJob0l8", "3:09"), "es": ("2XpHGRpNxyM", "3:55")},
+    "extras":     {"en": ("H68qkVjoCaU", "2:46"), "es": ("Q7aNukQg5hw", "3:25")},
+    "assistant-use": {"en": ("4IffVAhlAwA", "2:12"), "es": ("67rSRkfpkA0", "2:45")},
+    "companion":  {"en": ("hLYqhLZhbI4", "3:09"), "es": ("jB5Tayl8AgU", "3:55")},
     "diagnostics": {"en": ("scp84f3GiLs", "2:11"), "es": ("2ihtHwCQP_4", "2:36")},
 }
 PLAYLIST = {"en": "PLM2yuZIkkOv4", "es": "PLAx-paBq5bo8"}
