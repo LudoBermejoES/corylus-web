@@ -30,7 +30,9 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+/* Clears the sticky header, so a jumped-to heading is not hidden behind it
+   (WCAG 2.2 "Focus Not Obscured"). */
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + .5rem); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 body {
@@ -60,7 +62,18 @@ a  { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset
 .wrap.narrow { width: min(760px, 100% - 2rem); }
 .row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 
-header.site { border-bottom: 1px solid var(--border); padding: .75rem 0; }
+/* The page is one long scroll: without this the header, and with it the only
+   Download button, is gone for the remaining 94% of the page. --header-h feeds
+   scroll-padding below so an anchored heading is not hidden under the bar. */
+:root { --header-h: 4rem; }
+header.site {
+  border-bottom: 1px solid var(--border);
+  padding: .75rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--bg);
+}
 header.site nav { display: flex; gap: 1.25rem; align-items: center; flex-wrap: wrap; }
 header.site nav a { color: var(--fg-muted); text-decoration: none; font-weight: 600; font-size: .95rem; }
 header.site nav a:hover, header.site nav a:focus-visible { color: var(--accent); text-decoration: underline; }
@@ -166,9 +179,11 @@ footer.site .lang { padding-inline: .9rem; }
 
 /* Phones: the four in-page anchors wrapped the header to two rows and pushed
    the headline down by 80px. The page is one scroll, so keep only the last
-   anchor (Download) and the language switch on one row. */
+   anchor (Download, .nav-dl) and the language switch on one row. Without the
+   .nav-dl exception this hid Download too, leaving a first-time phone visitor a
+   header that offered only Ko-fi and a language switch. */
 @media (max-width: 599px) {
-  header.site nav a:not(.lang):not(.kofi) { display: none; }
+  header.site nav a:not(.lang):not(.kofi):not(.nav-dl) { display: none; }
   .brand img { height: 36px; }
 }
 
@@ -320,9 +335,22 @@ header.site nav a.kofi {
 }
 header.site nav a.kofi:hover, header.site nav a.kofi:focus-visible { filter: brightness(1.08); text-decoration: none; color: var(--on-accent) !important; }
 .kofi-line { color: var(--fg-muted); font-size: .95rem; max-width: 60ch; }
+
+/* Download: the page's one action, outlined in the sticky header so it reads as
+   the button it is without competing with the filled Ko-fi pill beside it. Shares
+   the Ko-fi pill's geometry so the two line up. */
+header.site nav a.nav-dl {
+  border: 2px solid var(--accent); color: var(--accent);
+  border-radius: 999px; padding: .35rem .95rem; min-height: 44px;
+  display: inline-flex; align-items: center; text-decoration: none;
+}
+header.site nav a.nav-dl:hover, header.site nav a.nav-dl:focus-visible {
+  background: var(--accent); color: var(--on-accent); text-decoration: none;
+}
 @media (max-width: 599px) {
   header.site nav { gap: .6rem; }
   header.site nav a.kofi { padding: .3rem .75rem; font-size: .9rem; }
+  header.site nav a.nav-dl { padding: .3rem .75rem; font-size: .9rem; }
 }
 @media (max-width: 599px) {
   header.site .row { flex-wrap: nowrap; }

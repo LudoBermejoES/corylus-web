@@ -182,6 +182,10 @@ STRINGS = {
             "Google Play need developer accounts I don't have yet. Paying for them is part of "
             "what support on Ko-fi is for."
         ),
+        # The Gatekeeper warning lives in #get, at the very bottom of a long page, but
+        # everyone who presses the hero button meets it. Say so where they press.
+        "hero_mac_note": "On a Mac, the first open needs two extra clicks",
+        "hero_mac_link": "here is why",
         "dl_gatekeeper": (
             "Corylus is not notarized by Apple yet, so the first time you open it macOS says "
             "the developer cannot be verified. Right-click Corylus.app, choose Open, then "
@@ -442,6 +446,8 @@ STRINGS = {
             "App Store y Google Play piden cuentas de desarrollador que aún no tengo. Pagarlas "
             "es parte de lo que cubre el apoyo en Ko-fi."
         ),
+        "hero_mac_note": "En Mac, la primera vez hacen falta dos clics más",
+        "hero_mac_link": "aquí te explicamos por qué",
         "dl_gatekeeper": (
             "Corylus todavía no está notarizado por Apple, así que la primera vez que lo abras "
             "macOS te dirá que no puede verificar al desarrollador. Haz clic derecho en "
@@ -885,7 +891,11 @@ def goals_panel(t):
 def page(t):
     p = t["dir_prefix"]
     other_href, other_label = t["other"]
-    nav = "".join(f'<a href="{h}">{esc(l)}</a>' for h, l in t["nav"])
+    # The download anchor carries .nav-dl so it survives the phone rule that hides the
+    # other in-page anchors, and so it can be styled as a button in the sticky header.
+    # Not .cta: that class already exists and carries a 2rem top margin.
+    nav = "".join(f'<a{" class=\"nav-dl\"" if h == "#get" else ""} href="{h}">{esc(l)}</a>'
+                  for h, l in t["nav"])
     private = "".join(
         f"<li><h3>{esc(h)}</h3><p>{esc(b)}</p></li>" for h, b in t["private"]
     )
@@ -996,6 +1006,7 @@ def page(t):
         <a id="dl-win-exp" href="{RELEASES_RAW}" data-platform="Windows" data-label="{esc(t['dl_experimental'])}" hidden></a>
         <span>{esc(t['dl_experimental_note'])}</span>
       </p>
+      <p class="note">{esc(t['hero_mac_note'])} — <a href="#get">{esc(t['hero_mac_link'])}</a>.</p>
       <p class="note">{esc(t['hero_note'])}</p>
       {kofi_hero}
       </div>
