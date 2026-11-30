@@ -1,11 +1,11 @@
 {
-  "version": "1.105.0",
-  "notes": "Three more companions join the cast: Fintan the curious salmon, Maud the lighthouse keeper and Dormy the sleepy dormouse. The companion can now offer a next step (a snapshot after a long revision, a search for a Story Bible entry you keep opening), only on your click, and «Presence only» keeps it reacting without comments.",
-  "pub_date": "2026-11-26T21:40:09Z",
+  "version": "1.107.0",
+  "notes": "Every companion now shows whole, nothing cut off, and is drawn larger. The companion's window grows to fit its speech bubble and stays in its corner, and choosing a companion right after switching it on always takes effect.",
+  "pub_date": "2026-11-30T07:43:24Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJicVdaZnN3OGl6SlM0TnAwTlE3cy9zbVhDM2pCRlk4VnYzd1prSDlKVEFkazJPbjdFNG0vanhaRnZUQm9XYWd1Yk5QQVppRDJRcDdhTnpPQ0JRamdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzI5MTk0CWZpbGU6Q29yeWx1c18xLjEwNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwNS4wCkRpOTJBdmVNUTZkZ0x3K3hmaTZmQUpLbEVtN0lHNzUxUkVzSUxjNjhJZ3hpSWtNZTlMY3NCSGNoeTBOT0NUenU3d2ZPNWd1dTYyMEVkU0Z3Z1J3QkJnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.105.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbytsYlJLVWhLZEp3WkJSdGIvbzNxSFJHTGVlNmgza2EzaU5XRi93OTRqMHVIZlFmbEZBdkNrRkxDOXJzbjZCRjlqakZ3U1BHajBSQStlMURraFN3dEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI0NTI1CWZpbGU6Q29yeWx1c18xLjEwNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwNy4wClhoVkg3RTlUWkc1NVZCWUVhc2JraVBrZ24yN3ZvUjk2eEdvRFlrazZNQTJtZ1JxeVppcEJWSGtoc1FTZkNFWGM2TEUwSFRGbGovZFJYZmp4WmNjaEJnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.107.0_x64-setup.exe"
     }
   }
 }
