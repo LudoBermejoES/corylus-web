@@ -1,11 +1,11 @@
 {
-  "version": "1.107.0",
-  "notes": "Every companion now shows whole, nothing cut off, and is drawn larger. The companion's window grows to fit its speech bubble and stays in its corner, and choosing a companion right after switching it on always takes effect.",
-  "pub_date": "2026-11-30T07:43:24Z",
+  "version": "1.108.0",
+  "notes": "Settings → General → Updates now lets you choose between Stable and Experimental updates. Experimental builds arrive first, for testing, and may have bugs; stable stays the default. Corylus can't go back to an older version, so switching back to Stable waits for the next stable update.\n\nImporting a Scrivener project keeps its paragraphs; before, the text of each document could arrive as one long block.",
+  "pub_date": "2026-11-30T10:30:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbytsYlJLVWhLZEp3WkJSdGIvbzNxSFJHTGVlNmgza2EzaU5XRi93OTRqMHVIZlFmbEZBdkNrRkxDOXJzbjZCRjlqakZ3U1BHajBSQStlMURraFN3dEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI0NTI1CWZpbGU6Q29yeWx1c18xLjEwNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwNy4wClhoVkg3RTlUWkc1NVZCWUVhc2JraVBrZ24yN3ZvUjk2eEdvRFlrazZNQTJtZ1JxeVppcEJWSGtoc1FTZkNFWGM2TEUwSFRGbGovZFJYZmp4WmNjaEJnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.107.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzE1MjZydVV5ZXJ3YnplSnpsVGVJTGRPVmNZRjBnN0VSVlFzcXZUdmlWUWZuejB2VWcvampDLzYvM2p0ZVV4U01pbHQwWUNzR01GaUx1clNHcG5GblFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM0NTY2CWZpbGU6Q29yeWx1c18xLjEwOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwOC4wCnpBS2ZKL3dTdHM2TmNrek1makpLRE5BampwNGx4U2gvVTBINGVDZXJ4N0hvNnJGOEVRNVZpazNvVy94OFRGUk9aaTBteHFjMWh3dXZCZFFtNVpLM0JnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.108.0_x64-setup.exe"
     }
   }
 }
