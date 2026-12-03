@@ -1,11 +1,11 @@
 {
-  "version": "1.108.1",
-  "notes": "Choosing Experimental updates now works: its warning opened behind Settings, so the choice could not be confirmed and stayed on Stable.\n\nSettings → General → Updates now lets you choose between Stable and Experimental updates. Experimental builds arrive first, for testing, and may have bugs; stable stays the default. Corylus can't go back to an older version, so switching back to Stable waits for the next stable update.\n\nImporting a Scrivener project keeps its paragraphs; before, the text of each document could arrive as one long block.\n\nmacOS: Corylus is not notarized yet, so Gatekeeper may say the app cannot be opened because the developer cannot be verified. Right-click (or Control-click) Corylus.app, choose Open, then Open again. Only needed once per downloaded copy.",
-  "pub_date": "2026-11-30T14:11:01Z",
+  "version": "1.108.4",
+  "notes": "Downloading Corylus for Mac works again. The app carried a signature macOS read as damaged, and that warning had no way past it, so a perfectly good download looked broken. If you sent someone a link and they told you the file was damaged, send them this one.\n\nmacOS: Corylus is not notarized by Apple yet, so the first open still warns that the developer cannot be verified. Right-click (or Control-click) Corylus.app and choose Open, then Open again. On macOS 15 and later that no longer works: open System Settings, go to Privacy & Security, and click Open Anyway. Only needed once per downloaded copy.",
+  "pub_date": "2026-12-03T16:43:42Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzhDekRKZkRvU0hFdmdsNkJ0Vmtya0VrbTA1UUVmbit3aVVjME53S0VPV3c4RDAyOFpSR05XdTMvNHZCbWhTeGhvZnJVMlF6VjlTU1V3UWZzdldFOEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQzMjMxCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDguMQpCL3JxRGsvai9GWEplZGNMalVKa1ptdXRNelZ1Vm5uM080Mzl4aEtON1dyVS8zcjJnUFh6RmFhRjgrUHZ2Nk4yZHRnenB4ZmhUa3p2d3hVUHMyWHNDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.108.1_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzhFL2VGWUtrMktyMGdSMWFXZVRkYkdXcXZyOGREQTAxUkRoTXI3YklnRGtVTFdDNXIzcThEc0ZRVVlER3h1SjFyY2EzMWtpSFBiUGw4NEhPR1ByQ2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE2MDU0CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDguNApzMVF5cTNkem5KNkJJcXUyNm41MUdkTXlqWHNFU1pxSG1vQU9lb0UzUHhwMWh1K0JwaklWOC9yVUdOM05QcWd3OGVSSXdHcWUvbGFMZWlaakZDWnpCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.108.4_aarch64.app.tar.gz"
     }
   }
 }
