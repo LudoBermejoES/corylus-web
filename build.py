@@ -186,11 +186,18 @@ STRINGS = {
         # everyone who presses the hero button meets it. Say so where they press.
         "hero_mac_note": "On a Mac, the first open needs two extra clicks",
         "hero_mac_link": "here is why",
+        # Wording checked against a real quarantined download on macOS 26 (2026-12-03),
+        # not from memory: the dialog is "Not Opened", there is no Open button in it, and
+        # the highlighted default is Move to Trash. Saying "right-click, Open" first sent
+        # people to a menu item macOS 15 removed.
         "dl_gatekeeper": (
-            "Corylus is not notarized by Apple yet, so the first time you open it macOS says "
-            "the developer cannot be verified. Right-click Corylus.app, choose Open, then "
-            "Open again. On macOS 15 or later, go to System Settings, then Privacy & Security, "
-            "and click Open Anyway. You only do this once per download."
+            "Corylus is not notarized by Apple yet, so the first time you open it macOS "
+            "refuses, with a window headed \u201cCorylus.app\u201d Not Opened. Click OK \u2014 not the "
+            "highlighted Move to Trash button. Then open System Settings, go to Privacy & "
+            "Security, scroll down to Security, and click Open Anyway on the line that says "
+            "Corylus.app was blocked. Confirm, and Corylus opens from then on. You only do "
+            "this once per download. On macOS 14 and earlier you can instead right-click "
+            "Corylus.app, choose Open, then Open again."
         ),
         "why_h": "Every chapter is a file on your disk",
         "why_p1": (
@@ -450,10 +457,12 @@ STRINGS = {
         "hero_mac_link": "aquí te explicamos por qué",
         "dl_gatekeeper": (
             "Corylus todavía no está notarizado por Apple, así que la primera vez que lo abras "
-            "macOS te dirá que no puede verificar al desarrollador. Haz clic derecho en "
-            "Corylus.app, elige Abrir y después Abrir otra vez. En macOS 15 o posterior, ve a "
-            "Ajustes del Sistema, entra en Privacidad y seguridad y pulsa Abrir igualmente. "
-            "Solo hace falta una vez por descarga."
+            "macOS se niega, con una ventana que dice «No se ha abierto Corylus.app». Pulsa "
+            "Aceptar, no el botón azul Trasladar a la Papelera. Luego abre Ajustes del Sistema, "
+            "entra en Privacidad y seguridad, baja hasta Seguridad y pulsa Abrir igualmente en "
+            "la línea que dice que se ha bloqueado Corylus.app. Confirma y, a partir de ahí, "
+            "Corylus se abre con normalidad. Solo hace falta una vez por descarga. En macOS 14 "
+            "o anterior puedes hacer clic derecho en Corylus.app, elegir Abrir y Abrir otra vez."
         ),
         "why_h": "Cada capítulo es un archivo de tu disco",
         "why_p1": (
