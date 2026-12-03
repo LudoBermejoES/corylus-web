@@ -19,6 +19,12 @@ RELEASES_RAW = "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases
 # while it is empty, so the site never ships a dead link.
 KOFI = "https://ko-fi.com/corylus"
 
+# The macOS install walkthrough, one per language. Unlisted on the channel:
+# the link works, the video is not listed. Recorded against macOS 26 after
+# 1.108.4 — if the Gatekeeper flow changes, these go stale and must be redone.
+VIDEO_INSTALL = {"en": "https://youtu.be/VSqt5NOFFfc",
+                 "es": "https://youtu.be/A4YxrOxuWNI"}
+
 # Support goals, in the order Ko-fi money is spent on them: the amounts in
 # euros, the names in each language's dictionary under "goals". RAISED_EUR is
 # the whole pot, filled into the goals in this order, so updating the panel
@@ -172,6 +178,7 @@ STRINGS = {
             "middle, and the Inspector with its synopsis, label and status on the right."
         ),
         "dl_mac": "Download for Mac",
+        "dl_video": "Watch how to install it on a Mac",
         "dl_win": "Download for Windows",
         "dl_ver": "version",
         "dl_experimental": "Try the experimental build ({version})",
@@ -443,6 +450,7 @@ STRINGS = {
             "el estado."
         ),
         "dl_mac": "Descargar para Mac",
+        "dl_video": "Mira cómo instalarlo en un Mac",
         "dl_win": "Descargar para Windows",
         "dl_ver": "versión",
         "dl_experimental": "Prueba la versión experimental ({version})",
@@ -1085,6 +1093,7 @@ def page(t):
       </p>
       <p class="note">{esc(t['dl_mobile'])}</p>
       <p class="note">{esc(t['dl_gatekeeper'])}</p>
+      <p class="note"><a href="{VIDEO_INSTALL[t['lang']]}">{esc(t['dl_video'])}</a></p>
     </div>
   </section>
 
