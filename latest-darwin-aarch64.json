@@ -1,11 +1,11 @@
 {
-  "version": "1.108.4",
-  "notes": "Downloading Corylus for Mac works again. The app carried a signature macOS read as damaged, and that warning had no way past it, so a perfectly good download looked broken. If you sent someone a link and they told you the file was damaged, send them this one.\n\nmacOS: Corylus is not notarized by Apple yet, so the first open still warns that the developer cannot be verified. Right-click (or Control-click) Corylus.app and choose Open, then Open again. On macOS 15 and later that no longer works: open System Settings, go to Privacy & Security, and click Open Anyway. Only needed once per downloaded copy.",
-  "pub_date": "2026-12-03T16:43:42Z",
+  "version": "1.109.0",
+  "notes": "Grammar checking now sets itself up on its own. On a Mac with no Java it downloads a small runtime, checks it and installs it. Before, it stopped and told you to install Java by hand, which nothing in Corylus explained how to do.\n\nIf setting it up does fail, Corylus now says what happened in your own language and what to try next, instead of showing the engine's English error, and the download button stays available so you can try again.\n\nmacOS: Corylus is not notarized by Apple yet, so the first open still warns that the developer cannot be verified. Click OK — not the highlighted Move to Trash button. Then open System Settings, go to Privacy & Security, scroll down to Security, and click Open Anyway. Only needed once per downloaded copy.",
+  "pub_date": "2026-12-04T10:16:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzhFL2VGWUtrMktyMGdSMWFXZVRkYkdXcXZyOGREQTAxUkRoTXI3YklnRGtVTFdDNXIzcThEc0ZRVVlER3h1SjFyY2EzMWtpSFBiUGw4NEhPR1ByQ2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE2MDU0CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDguNApzMVF5cTNkem5KNkJJcXUyNm41MUdkTXlqWHNFU1pxSG1vQU9lb0UzUHhwMWh1K0JwaklWOC9yVUdOM05QcWd3OGVSSXdHcWUvbGFMZWlaakZDWnpCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.108.4_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZTUUx5ZzlQN0NEdkQyaUQyRFVKNEhqeTJzZlpXbXFZRzUvalNoM3I2UUl6RGQzZVNYL3pkNHo4OUpJcVJtaHI5OGt6S0tDSXFSS29ZU3VNMmhsaWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc5MTg4CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDkuMApKMTVqK1JPZzBPTFJMWktZRFM0V282Wkp5UGhiQjc4bHpJcS9OTjVST3NRM1ZHS20yT3ZVZHMvSEs1SmR5VEVtUWFXbWlnejRQU2lPZmIvTzRHVzRDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.0_aarch64.app.tar.gz"
     }
   }
 }
