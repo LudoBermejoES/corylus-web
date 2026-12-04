@@ -1,11 +1,11 @@
 {
-  "version": "1.108.1",
-  "notes": "Choosing Experimental updates now works: its warning opened behind Settings, so the choice could not be confirmed and stayed on Stable.\n\nSettings → General → Updates now lets you choose between Stable and Experimental updates. Experimental builds arrive first, for testing, and may have bugs; stable stays the default. Corylus can't go back to an older version, so switching back to Stable waits for the next stable update.\n\nImporting a Scrivener project keeps its paragraphs; before, the text of each document could arrive as one long block.",
-  "pub_date": "2026-11-30T12:00:37Z",
+  "version": "1.109.0",
+  "notes": "Grammar checking now sets itself up on its own. On a computer with no Java it downloads a small runtime, checks it and installs it; before, it stopped and told you to install Java by hand, which nothing in Corylus explained how to do.\n\nIf setting up grammar checking does fail, Corylus says what happened in your language and what to try next, and the download button stays available so you can try again. Before, it showed the engine's own English error.",
+  "pub_date": "2026-12-04T11:01:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3pYM0crZkxFcjBCazV3akhWUElNdTdOaUlOeVVmSUwzNkFPSEFJdDkza1RMZ1Z0c05BNmlYcjc1NzlLWjkwYkRtTjdqdXJlTlpFRGwzV2NPa1UwNEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQwMDEzCWZpbGU6Q29yeWx1c18xLjEwOC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwOC4xClVabWg3cHNOWEFBODE3MTJoWEYyaTI4d3ltbnRiVUd4ZS8vaER0R2s0R0Y4cDEramMvcXZNMlBueU95MFFFN21JcFlaUG9jNEdGcG55V2lXNU9WWUN3PT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.108.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzgySUJKaXRlK0xtcDA0REFjUzl0ZWVBMXcvaHZwSXI5NHhtQytETVZTaURQNXpXWUJtNTVRM2huWVY1ZjBXY1BvNnhvSEI2UXB2c3JSSmxQa3VxL1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgyMDE0CWZpbGU6Q29yeWx1c18xLjEwOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwOS4wCklmbmJUbDJWM1psaEdOc1YvczF1Q0F5WUlHMUtkQzdaWnR3dXJEcHFVRmpLVTRMMDYrenNKS3V1YVlPbHF0U3BLcFJUY0tFc3pHWE5SWjRVWjJIMENRPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.0_x64-setup.exe"
     }
   }
 }
