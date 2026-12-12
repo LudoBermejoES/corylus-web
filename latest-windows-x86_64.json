@@ -1,11 +1,11 @@
 {
-  "version": "1.109.0",
-  "notes": "Grammar checking now sets itself up on its own. On a computer with no Java it downloads a small runtime, checks it and installs it; before, it stopped and told you to install Java by hand, which nothing in Corylus explained how to do.\n\nIf setting up grammar checking does fail, Corylus says what happened in your language and what to try next, and the download button stays available so you can try again. Before, it showed the engine's own English error.",
-  "pub_date": "2026-12-04T11:01:11Z",
+  "version": "1.109.3",
+  "notes": "Cloud sync no longer gets stuck after a few hours. Rclone's own messages were never read, and once they piled up every sync waited ten minutes and gave up until you restarted Corylus. Now they are read as they come, and a sync that is still running is not started a second time.\n\nWhen a document you have open changes on disk, for example because cloud sync brought a newer copy, the cursor stays where you were writing. Before, it jumped to the end of the document.",
+  "pub_date": "2026-12-12T17:03:43Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzgySUJKaXRlK0xtcDA0REFjUzl0ZWVBMXcvaHZwSXI5NHhtQytETVZTaURQNXpXWUJtNTVRM2huWVY1ZjBXY1BvNnhvSEI2UXB2c3JSSmxQa3VxL1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgyMDE0CWZpbGU6Q29yeWx1c18xLjEwOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwOS4wCklmbmJUbDJWM1psaEdOc1YvczF1Q0F5WUlHMUtkQzdaWnR3dXJEcHFVRmpLVTRMMDYrenNKS3V1YVlPbHF0U3BLcFJUY0tFc3pHWE5SWjRVWjJIMENRPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzRVVUNZTEJzejAvcmJmS0NNRkF6bUhYYWplRkh5YVpLUVNhN01UVmhZdXQwUHpEc2hXa2RIYllZTjFrMk1NVG5vaG9tSXlCbFR6TDM1eDVGWGVEakFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk1MDAxCWZpbGU6Q29yeWx1c18xLjEwOS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwOS4zCmovekFtT1drL3ZSYXBTZXJRS1NyWHlONTI3WVMvc2pFWG1qSEZJVzl4L2pSdi9zMzUyUFYwK2dYZUh1M1d1ZWE3bVhvejdlWjZZeHZ5NkRGdkN4VkRRPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.3_x64-setup.exe"
     }
   }
 }
