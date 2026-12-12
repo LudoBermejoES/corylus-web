@@ -1,11 +1,11 @@
 {
-  "version": "1.109.0",
-  "notes": "Grammar checking now sets itself up on its own. On a Mac with no Java it downloads a small runtime, checks it and installs it. Before, it stopped and told you to install Java by hand, which nothing in Corylus explained how to do.\n\nIf setting it up does fail, Corylus now says what happened in your own language and what to try next, instead of showing the engine's English error, and the download button stays available so you can try again.\n\nmacOS: Corylus is not notarized by Apple yet, so the first open still warns that the developer cannot be verified. Click OK — not the highlighted Move to Trash button. Then open System Settings, go to Privacy & Security, scroll down to Security, and click Open Anyway. Only needed once per downloaded copy.",
-  "pub_date": "2026-12-04T10:16:40Z",
+  "version": "1.109.3",
+  "notes": "Cloud sync no longer gets stuck after a few hours. Rclone's own messages were never read, and once they piled up every sync waited ten minutes and gave up until you restarted Corylus. Now they are read as they come, and a sync that is still running is not started a second time.\n\nWhen a document you have open changes on disk, for example because cloud sync brought a newer copy, the cursor stays where you were writing. Before, it jumped to the end of the document.\n\nmacOS: Corylus is not notarized by Apple yet, so the first open still warns that the developer cannot be verified. Click OK — not the highlighted Move to Trash button. Then open System Settings, go to Privacy & Security, scroll down to Security, and click Open Anyway. Only needed once per downloaded copy.",
+  "pub_date": "2026-12-12T17:20:18Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZTUUx5ZzlQN0NEdkQyaUQyRFVKNEhqeTJzZlpXbXFZRzUvalNoM3I2UUl6RGQzZVNYL3pkNHo4OUpJcVJtaHI5OGt6S0tDSXFSS29ZU3VNMmhsaWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc5MTg4CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDkuMApKMTVqK1JPZzBPTFJMWktZRFM0V282Wkp5UGhiQjc4bHpJcS9OTjVST3NRM1ZHS20yT3ZVZHMvSEs1SmR5VEVtUWFXbWlnejRQU2lPZmIvTzRHVzRDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzN4WkF6TDdGVGcvU3l4VHdmZW9FeUpzNFplb2pBRTlpOTNRN2FoRVduVm5hdlJEK0dVaHNNK3BSMXkvT3NUaVRtWERmVExDS0xoUEY3aksvaU9zaUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk1OTk1CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDkuMwpnUFZhb1hVVkhKUVROalpVZW1iajlhWnRsV29weUhSSGJFb3h2K0pJZTNJMTd2bEJaMkt0a3lwNTFrL1c3ekJndEJ1WFFiSlpFazNvaXRUd1dSV2tEdz09Cg==",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.3_aarch64.app.tar.gz"
     }
   }
 }
