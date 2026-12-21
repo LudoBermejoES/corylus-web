@@ -1,11 +1,11 @@
 {
-  "version": "1.109.3",
-  "notes": "Cloud sync no longer gets stuck after a few hours. Rclone's own messages were never read, and once they piled up every sync waited ten minutes and gave up until you restarted Corylus. Now they are read as they come, and a sync that is still running is not started a second time.\n\nWhen a document you have open changes on disk, for example because cloud sync brought a newer copy, the cursor stays where you were writing. Before, it jumped to the end of the document.",
-  "pub_date": "2026-12-12T17:03:43Z",
+  "version": "1.109.4",
+  "notes": "Without a network, cloud sync stops trying on every save. It waits, a little longer each time, and the moment the connection is back it syncs again. Being offline is no longer reported as a sync failure, and «Sync now» still runs whenever you press it.",
+  "pub_date": "2026-12-21T11:29:45Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzRVVUNZTEJzejAvcmJmS0NNRkF6bUhYYWplRkh5YVpLUVNhN01UVmhZdXQwUHpEc2hXa2RIYllZTjFrMk1NVG5vaG9tSXlCbFR6TDM1eDVGWGVEakFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk1MDAxCWZpbGU6Q29yeWx1c18xLjEwOS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwOS4zCmovekFtT1drL3ZSYXBTZXJRS1NyWHlONTI3WVMvc2pFWG1qSEZJVzl4L2pSdi9zMzUyUFYwK2dYZUh1M1d1ZWE3bVhvejdlWjZZeHZ5NkRGdkN4VkRRPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3dtVHNTdG8zdDM4Q1Q5ZWNUdGo4bDdLeXk3RTBqNXZSL3pOajdid2VwaGp1U25NaGlzdFRQTnQ2TGZqb1pUVkZhUmdGdE5SQlczdHR2R2thT1ZwU0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUyNDIyCWZpbGU6Q29yeWx1c18xLjEwOS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwOS40CmxqT1NtdElsWFZMYzJWcmFRWEp5cUIvVmg3M0kvUlFhOERkRkdOZDByblhDVG8ySkNabEZmSkhPNXZyUCtyTHRldWN3aWRkdmhyaUlkbGRScldGV0JRPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.4_x64-setup.exe"
     }
   }
 }
