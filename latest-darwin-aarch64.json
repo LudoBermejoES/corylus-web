@@ -1,11 +1,11 @@
 {
-  "version": "1.109.3",
-  "notes": "Cloud sync no longer gets stuck after a few hours. Rclone's own messages were never read, and once they piled up every sync waited ten minutes and gave up until you restarted Corylus. Now they are read as they come, and a sync that is still running is not started a second time.\n\nWhen a document you have open changes on disk, for example because cloud sync brought a newer copy, the cursor stays where you were writing. Before, it jumped to the end of the document.\n\nmacOS: Corylus is not notarized by Apple yet, so the first open still warns that the developer cannot be verified. Click OK — not the highlighted Move to Trash button. Then open System Settings, go to Privacy & Security, scroll down to Security, and click Open Anyway. Only needed once per downloaded copy.",
-  "pub_date": "2026-12-12T17:20:18Z",
+  "version": "1.109.4",
+  "notes": "Without a network, cloud sync stops trying on every save. It waits, a little longer each time, and the moment the connection is back it syncs again. Being offline is no longer reported as a sync failure, and «Sync now» still runs whenever you press it.\n\nmacOS: Corylus is not notarized by Apple yet, so the first open still warns that the developer cannot be verified. Click OK — not the highlighted Move to Trash button. Then open System Settings, go to Privacy & Security, scroll down to Security, and click Open Anyway. Only needed once per downloaded copy.",
+  "pub_date": "2026-12-21T10:10:48Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzN4WkF6TDdGVGcvU3l4VHdmZW9FeUpzNFplb2pBRTlpOTNRN2FoRVduVm5hdlJEK0dVaHNNK3BSMXkvT3NUaVRtWERmVExDS0xoUEY3aksvaU9zaUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk1OTk1CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDkuMwpnUFZhb1hVVkhKUVROalpVZW1iajlhWnRsV29weUhSSGJFb3h2K0pJZTNJMTd2bEJaMkt0a3lwNTFrL1c3ekJndEJ1WFFiSlpFazNvaXRUd1dSV2tEdz09Cg==",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.3_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzhIajRZdytaeTlwaCtsay95MWxlOFVPRTJia04vTDkrRFJVN3h5SXhKNUlqVUhOUVBUL0VjK1VQVkthMzdvalA2ZkFPZmpQMVhkOVdhZFU5MkdTWVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ3NzUwCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDkuNAp2b0pNVkpHanFSZ25aeUxTb2pWdjgwbk1KN3ZiZGZHVmorTURqMStHTzFVZmR5TzZodTZYb1B5d2tTd3BEdXdrZnE1VXBDcVE5OU5wZG1LWENiL0NDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.4_aarch64.app.tar.gz"
     }
   }
 }
