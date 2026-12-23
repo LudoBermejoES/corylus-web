@@ -1,11 +1,11 @@
 {
-  "version": "1.109.4",
-  "notes": "Without a network, cloud sync stops trying on every save. It waits, a little longer each time, and the moment the connection is back it syncs again. Being offline is no longer reported as a sync failure, and «Sync now» still runs whenever you press it.",
-  "pub_date": "2026-12-21T11:29:45Z",
+  "version": "1.109.11",
+  "notes": "When two computers change the same document, Corylus keeps every version. The one you turn down stays in the project's conflicts folder. A sync that fails halfway no longer leaves a document without its file, and closing Corylus in the middle of a save can no longer cut a document short later. The home screen shows all the projects on this computer, not only the last ten you opened, and no longer offers to download the ones you already have. The grammar checker closes when you quit Corylus, and its download is verified before it is installed.",
+  "pub_date": "2026-12-23T20:11:29Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3dtVHNTdG8zdDM4Q1Q5ZWNUdGo4bDdLeXk3RTBqNXZSL3pOajdid2VwaGp1U25NaGlzdFRQTnQ2TGZqb1pUVkZhUmdGdE5SQlczdHR2R2thT1ZwU0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUyNDIyCWZpbGU6Q29yeWx1c18xLjEwOS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwOS40CmxqT1NtdElsWFZMYzJWcmFRWEp5cUIvVmg3M0kvUlFhOERkRkdOZDByblhDVG8ySkNabEZmSkhPNXZyUCtyTHRldWN3aWRkdmhyaUlkbGRScldGV0JRPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzF3MjNVbWJqaG9MYjBXWGxoN2tEMitHTGRLVVRQRnhVUGg4dXEzVHcvN2FQOVVFeDZwSjVDNmNoVlNOemNiRU9VSmQ0Yjd2UDE0Y05HaWRRN1FwT3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU2NjU2CWZpbGU6Q29yeWx1c18xLjEwOS4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xMDkuMTEKK1VnUkFmbEZZeVVaTElXbnd6ZjhIMWJRakMzRU44SEFCdDBYRHUwdXlZeFZBK0U0T0FSa2x0MTlzSGFkT0k1SnIyNy95ZGdXV3JRV0JxVTBzdkRkQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.11_x64-setup.exe"
     }
   }
 }
