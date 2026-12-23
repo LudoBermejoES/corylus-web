@@ -1,11 +1,11 @@
 {
-  "version": "1.109.6",
-  "notes": "The blank lines you leave between paragraphs now stay. They used to disappear when you switched tabs, reopened the document or synced it. They also show up as a gap when you export. When sync brings a change that only affects blank lines or formatting, the open document now shows it. Update Corylus on all your computers: an older version removes those blank lines when it saves the document.\n\nmacOS: Corylus is not notarized by Apple yet, so the first open still warns that the developer cannot be verified. Click OK — not the highlighted Move to Trash button. Then open System Settings, go to Privacy & Security, scroll down to Security, and click Open Anyway. Only needed once per downloaded copy.",
-  "pub_date": "2026-12-23T15:08:10Z",
+  "version": "1.109.11",
+  "notes": "When two computers change the same document, Corylus keeps every version. The one you turn down stays in the project's conflicts folder. A sync that fails halfway no longer leaves a document without its file, and closing Corylus in the middle of a save can no longer cut a document short later. The home screen shows all the projects on this computer, not only the last ten you opened, and no longer offers to download the ones you already have. On a Mac, natural voices read aloud again. The grammar checker closes when you quit Corylus, and its download is verified before it is installed.",
+  "pub_date": "2026-12-23T19:57:19Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzhCRVl6aTRFUThWZHIvc2l4OVdYTGxxNVhHUEsvYmpremMxbnV5dXdYZldFaUpLNEFzdy9VZGw2anROUGk5eUUyYVc4RXJGemFmMThYS1ZJK0JmS0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM4NDYyCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDkuNgp6SHhIOHVtKzVWVXI3eVM4a1d4SVo3Y3lQdVNhaUhPRVBuSE1xeTRZcTNXTFRSNktyZUtWdXlsbGYwRjBuOTF4MnY5QnJuR2N5aG5VcTExVjM5L1JBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.6_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3o0cnRIQVp6N2gyNlNMVGptOGNXQVFDVmFwRjZiQy9QWCtCTzdZa2dzOC9WQzRtMnRiZTNzU0YwR08vSHcxT29EVTdkN1BSQ2ErNnpCKzQ4bGJSMmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU1ODExCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDkuMTEKdEZ1ejh4c0djS25IN3JzcTc5VThnbW5ENldWRGlKUGw1dm9oczh1QzNtYk9jalJVSWw5algzeG1VaForLzgwODZuZDMwRWF4aHM5NHYybjdnOGZoQUE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.11_aarch64.app.tar.gz"
     }
   }
 }
