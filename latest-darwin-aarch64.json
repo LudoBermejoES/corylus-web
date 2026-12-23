@@ -1,11 +1,11 @@
 {
-  "version": "1.109.5",
-  "notes": "On a Mac, Corylus no longer piles up hundreds of megabytes of memory when the system's spell checker stops answering. To achieve that, plain text fields on a Mac, such as titles and comments, no longer show the system's red spelling underlines. The editor keeps Corylus's own spell check. The grammar checker now has a memory limit, so it cannot keep growing on computers with a lot of memory.\n\nmacOS: Corylus is not notarized by Apple yet, so the first open still warns that the developer cannot be verified. Click OK — not the highlighted Move to Trash button. Then open System Settings, go to Privacy & Security, scroll down to Security, and click Open Anyway. Only needed once per downloaded copy.",
-  "pub_date": "2026-12-22T05:58:12Z",
+  "version": "1.109.6",
+  "notes": "The blank lines you leave between paragraphs now stay. They used to disappear when you switched tabs, reopened the document or synced it. They also show up as a gap when you export. When sync brings a change that only affects blank lines or formatting, the open document now shows it. Update Corylus on all your computers: an older version removes those blank lines when it saves the document.\n\nmacOS: Corylus is not notarized by Apple yet, so the first open still warns that the developer cannot be verified. Click OK — not the highlighted Move to Trash button. Then open System Settings, go to Privacy & Security, scroll down to Security, and click Open Anyway. Only needed once per downloaded copy.",
+  "pub_date": "2026-12-23T15:08:10Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3pqVnpHK3hSUkx6aW9ZZTFBRFpJeU1RRWZJZEtxeUZMOFpZUlVqcVZvVUdtbENZT2pDUVdmaDVnQXZyeFgvNGtJUjdXUEx4TWxLV2V4VExFeDFCVUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE5MDQyCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDkuNQpCRTVYbG5ueGZTdDBIdWgrS0FmV2xsQVRGcXUxTCtZOUtXZ2ZlWis5YnBweEJuNWdhbGRZTVFLNkNaTnZ0YmllQWJ1aXgydXFEbTFKZXhxaFZZbGlBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.5_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzhCRVl6aTRFUThWZHIvc2l4OVdYTGxxNVhHUEsvYmpremMxbnV5dXdYZldFaUpLNEFzdy9VZGw2anROUGk5eUUyYVc4RXJGemFmMThYS1ZJK0JmS0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM4NDYyCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDkuNgp6SHhIOHVtKzVWVXI3eVM4a1d4SVo3Y3lQdVNhaUhPRVBuSE1xeTRZcTNXTFRSNktyZUtWdXlsbGYwRjBuOTF4MnY5QnJuR2N5aG5VcTExVjM5L1JBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.6_aarch64.app.tar.gz"
     }
   }
 }
