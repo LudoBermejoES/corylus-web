@@ -1,11 +1,11 @@
 {
-  "version": "1.109.13",
-  "notes": "A document that another program saved in an encoding other than UTF-8 no longer opens empty, and what you type can no longer replace its text. Corylus tells you it cannot open it and leaves the file as it was. When a document cannot be saved, Corylus says so next to its title. Choosing Save as you close its tab keeps the tab open if the save fails, so you do not lose what you wrote. The grammar checker no longer underlines one document with the mistakes of another.",
-  "pub_date": "2026-12-24T08:59:07Z",
+  "version": "1.109.16",
+  "notes": "Corylus saves everything when you close a project or quit, and asks you if something cannot be saved; on a Mac, Cmd+Q could lose the last words you typed. A Story Bible entry no longer loses a second edit after you change tab or add a relationship. What you type while a document is renamed, moved or sent to the trash is saved in the document itself. A document opened in its own window shows its text again, and that window closes with the project.",
+  "pub_date": "2026-12-24T12:22:01Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzRiSWlMZjhlVGxXa0Z3b1NsaUxhRGNtZVY5cUFmSmRvRHQwWDdFaEZQRkFhcUFNaUFjUFBtMjQ2SldlNjcyYjRMazlsd1BZaWVsbnd3bmJtYlNzS1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAyNzAzCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDkuMTMKZEk5dXVlMGkzWDUzZjJvNkdxcW5wenA5OFJXU3gwbXVSRzNwaWZCQTJvMjlWWDZ2TjlFdW5wT3pwVGxtc1RoMDFES1RFeFRUcHdDR2xuMnhXSjFJRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.13_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3krVXY4REhxbTVUYWRhdlNjdXNzbXR3V0RGZkFJbG5sREROQjkyQUh4Yi9nQ2drZXo2S3B6Rmh0TEJKTWhPVGdoSGw5SEhtaTIweXNIMGxHN2tib0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0ODI3CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDkuMTYKLytUWUJ1T0RBUHFJcUJyNGQ0MUFVTzdRTE9zaG1PbGV4dHdHVDhtTXZuUUFKSU5UMGhCTktTaWFsSktpU1R6SHBNeURyL01kS3lCdVFJYVQwR0p5Q0E9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.16_aarch64.app.tar.gz"
     }
   }
 }
