@@ -1,11 +1,11 @@
 {
-  "version": "1.109.11",
-  "notes": "When two computers change the same document, Corylus keeps every version. The one you turn down stays in the project's conflicts folder. A sync that fails halfway no longer leaves a document without its file, and closing Corylus in the middle of a save can no longer cut a document short later. The home screen shows all the projects on this computer, not only the last ten you opened, and no longer offers to download the ones you already have. The grammar checker closes when you quit Corylus, and its download is verified before it is installed.",
-  "pub_date": "2026-12-23T20:11:29Z",
+  "version": "1.109.17",
+  "notes": "A Story Bible entry saves everything you write. Closing a project and quitting Corylus save every open tab first, and ask you if something cannot be saved. What you type while a document is renamed, moved or sent to the trash is saved in the document itself. A document or its notes opened in their own window show their text again, and those windows close with the project. A document saved in an encoding other than UTF-8 no longer opens empty, and Corylus says so next to a document's title when it cannot be saved. The grammar checker no longer underlines one document with the mistakes of another.",
+  "pub_date": "2026-12-25T10:01:40Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzF3MjNVbWJqaG9MYjBXWGxoN2tEMitHTGRLVVRQRnhVUGg4dXEzVHcvN2FQOVVFeDZwSjVDNmNoVlNOemNiRU9VSmQ0Yjd2UDE0Y05HaWRRN1FwT3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU2NjU2CWZpbGU6Q29yeWx1c18xLjEwOS4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xMDkuMTEKK1VnUkFmbEZZeVVaTElXbnd6ZjhIMWJRakMzRU44SEFCdDBYRHUwdXlZeFZBK0U0T0FSa2x0MTlzSGFkT0k1SnIyNy95ZGdXV3JRV0JxVTBzdkRkQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzR0RXJQMVR5WXZyK3NwbThOeW81bEZDRkVSU0t1VC80TktJNjJ1ZFZzMHZZYTZnZlYwSWtlZkpDZ3lCYlYvNTFBcTFDS0R0bmZyS1lrUDNPOFpEcWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkyODc1CWZpbGU6Q29yeWx1c18xLjEwOS4xN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xMDkuMTcKdGtnMzZEbXVhbk5UdXZhNGNpTzAzdzVhVkNFVEc3RkJ5b2xmSHk0SzlLVjlhQlpsVWdZTHMyNkI4QUltSDNrU05uQ1QwTG5rUVoxNWJhZjM4YWxtQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.17_x64-setup.exe"
     }
   }
 }
