@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0-alpha.1",
+  "notes": "Corylus has its own grammar checker for Spanish and English, which replaces LanguageTool. It works offline and does not need Java; install it in Settings → Language. In Spanish it checks the dashes of dialogue, and a new command checks the grammar of the whole project. This version is an alpha: to go back to stable, install it again from the website.",
+  "pub_date": "2026-12-25T15:26:16Z",
+  "platforms": {
+    "experimental-darwin": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3o4TjhUWGlCVWltcDMyek1lSjBlY0YzRnd6RXlJQU1KZG9QbHRrRmtQUjZiTm5MRW10enljSDVybXVMNzIrWmorOU0zT1lYWndQN0YrWk1sd0xFdlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjEyMTEwCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAtYWxwaGEuMQpxeE9mdlhEZUs3UFdSWDBoMU5NQlBNNHdWUjBLb08yemtYTEN5bElYSUt5NTNxQlVqSWZ2VHlvV3RVT3ZEa2l6ckQ2cUpYSFMzUUNpUll2L2pjUE1Ddz09Cg==",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-alpha.1_aarch64.app.tar.gz"
+    }
+  }
+}
