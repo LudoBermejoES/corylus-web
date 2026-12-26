@@ -1,11 +1,11 @@
 {
-  "version": "1.109.17",
-  "notes": "A Story Bible entry saves everything you write. Closing a project and quitting Corylus save every open tab first, and ask you if something cannot be saved. What you type while a document is renamed, moved or sent to the trash is saved in the document itself. A document or its notes opened in their own window show their text again, and those windows close with the project. A document saved in an encoding other than UTF-8 no longer opens empty, and Corylus says so next to a document's title when it cannot be saved. The grammar checker no longer underlines one document with the mistakes of another.",
-  "pub_date": "2026-12-25T10:01:40Z",
+  "version": "1.109.19",
+  "notes": "Cloud sync no longer uses the processor when there is nothing to upload. Changing the font, the labels or other project settings no longer stops the project's structure from syncing with your other computers.",
+  "pub_date": "2026-12-26T22:57:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzR0RXJQMVR5WXZyK3NwbThOeW81bEZDRkVSU0t1VC80TktJNjJ1ZFZzMHZZYTZnZlYwSWtlZkpDZ3lCYlYvNTFBcTFDS0R0bmZyS1lrUDNPOFpEcWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkyODc1CWZpbGU6Q29yeWx1c18xLjEwOS4xN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xMDkuMTcKdGtnMzZEbXVhbk5UdXZhNGNpTzAzdzVhVkNFVEc3RkJ5b2xmSHk0SzlLVjlhQlpsVWdZTHMyNkI4QUltSDNrU05uQ1QwTG5rUVoxNWJhZjM4YWxtQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbytudUxCMWRMc3piSU91VHhBRWtRN2NmVDVJQXUzekZiM0NQN2UrN201U3RvZmt6OTR4TVVnZnJPRFZycVZrY2R2L0hidTk1aXI0SkJPaXFWZXA5VVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE4MzQ4CWZpbGU6Q29yeWx1c18xLjEwOS4xOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xMDkuMTkKSWhTY3gzU1drWUR1MFA2UXNWRHRhNG9JdENpakhmUGlOU3hLQmQwUTJWR2JLajZpSktuNDJERHd0a0J4NzdMVktZTDZzUjJaSzduandlNi9zV2RtQUE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.19_x64-setup.exe"
     }
   }
 }
