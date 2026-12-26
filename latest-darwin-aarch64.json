@@ -1,11 +1,11 @@
 {
-  "version": "1.109.16",
-  "notes": "Corylus saves everything when you close a project or quit, and asks you if something cannot be saved; on a Mac, Cmd+Q could lose the last words you typed. A Story Bible entry no longer loses a second edit after you change tab or add a relationship. What you type while a document is renamed, moved or sent to the trash is saved in the document itself. A document opened in its own window shows its text again, and that window closes with the project.",
-  "pub_date": "2026-12-24T12:22:01Z",
+  "version": "1.109.19",
+  "notes": "Cloud sync no longer uses the processor when there is nothing to upload. Changing the font, the labels or other project settings no longer stops the project's structure from syncing with your other computers. Opening a project no longer closes Corylus the first time a newly installed module runs.",
+  "pub_date": "2026-12-26T19:17:41Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3krVXY4REhxbTVUYWRhdlNjdXNzbXR3V0RGZkFJbG5sREROQjkyQUh4Yi9nQ2drZXo2S3B6Rmh0TEJKTWhPVGdoSGw5SEhtaTIweXNIMGxHN2tib0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0ODI3CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDkuMTYKLytUWUJ1T0RBUHFJcUJyNGQ0MUFVTzdRTE9zaG1PbGV4dHdHVDhtTXZuUUFKSU5UMGhCTktTaWFsSktpU1R6SHBNeURyL01kS3lCdVFJYVQwR0p5Q0E9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.16_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzdNWXlCVDdERE5kN1QrakR6ZWQySFlPUFQzeUtibDJtYXVxcis4ZkpleUhaOU5QNVMwWjBNUjBzc1JDbVVBTUd4QlNmZFJ1ckw4TjVzUU8wQWQ4QncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzEyMjg4CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMDkuMTkKMGdudnBKQy9yWTFjTjRTWHdIMG9GcE1IQ09scEJPQy9YNlluK0dzT0F2TE1OcSs1dGpvdzRiMmlZcUJPVHlzTHZBVFdxc2FYVE4yQlV4MzJpclQ5QlE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.19_aarch64.app.tar.gz"
     }
   }
 }
