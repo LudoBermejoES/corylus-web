@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0-alpha.3",
-  "notes": "Corylus now updates rclone, the program that syncs with your cloud, by itself. If the download fails, it keeps syncing with the version you have. Other programs and web pages can no longer give orders to rclone while Corylus is open. This version is an alpha: to go back to stable, install it again from the website, then press Download in Settings → Cloud.",
-  "pub_date": "2026-12-27T09:49:59Z",
+  "version": "2.0.0-alpha.4",
+  "notes": "Writing while your project syncs no longer cuts the sync off or reports your own text as a conflict. Autosave waits for the sync to finish, 5 seconds at most. This version is an alpha: to go back to stable, install it again from the website, then press Download in Settings → Cloud.",
+  "pub_date": "2026-12-27T11:22:18Z",
   "platforms": {
     "experimental-darwin": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzMwV1hBUU45V2hSVld3RVhyMDBNcVdQVG1aYkRBb0w1MTBNNzNPUlRoRWhMUWNTWXlmRk9iWG1VS2gwN0o3Y3VPYXh2TEl6eHRnUmF4YnBGNzVHMlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY0ODk2CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAtYWxwaGEuMwpIMnZidHRXWjNFTTUrOHNHTXgwSDNBNkdOMnRHR3hrWTJQTkRQRElCdFlqT1l5ZXV5OEI3cGMvSWZQclQ0aGU2YlBxQjhEVW5ETFBGOVhwVXp4dzFCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-alpha.3_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3lMYW1TbVhtT2QyRDd6MmlUZ1Y0TThLWVdvNW14MU12S0lmL3RINW1seXpsa3g2U2FwTklCSEJ0aDVtQ2ZGS1lEdTFUZDVDNGhObDFYUEtUSEFBRFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcwNDAxCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAtYWxwaGEuNAo4QXczZDRBYktLMExtWmt4VnAwb28xc0VkZ1FPMU5sWXcyZHNpQXk2dDNQcDVFOGwvMUFwbllabWlDbG9TN3JiOEZDSk1OZEFmZDA1Zk5aekk4bjdDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-alpha.4_aarch64.app.tar.gz"
     }
   }
 }
