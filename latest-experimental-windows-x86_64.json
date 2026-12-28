@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0-alpha.4",
-  "notes": "Corylus now updates rclone, the program that syncs with your cloud, by itself. If the download fails, it keeps syncing with the version you have. Other programs and web pages can no longer give orders to rclone while Corylus is open. Writing while your project syncs no longer cuts the sync off or reports your own text as a conflict. Autosave waits for the sync to finish, 5 seconds at most. This version is an alpha: to go back to stable, install it again from the website, then press Download in Settings → Cloud.",
-  "pub_date": "2026-12-27T12:19:26Z",
+  "version": "2.0.0-alpha.5",
+  "notes": "If LanguageTool was still running after you moved to the alpha, Corylus now stops it when it starts. It no longer takes up memory, and its folder can be removed in Settings → Language. This version is an alpha: to go back to stable, install it again from the website, then press Download in Settings → Cloud.",
+  "pub_date": "2026-12-28T19:05:10Z",
   "platforms": {
     "experimental-windows": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mby9qUlRmb2hGQWk2NThyM0lvK3VCeWlCeDE3R1N5SXlYSml2a1BybjVzZWdxNit0WmZZRVhzbnFlb2JlQVk2M1dDMkVwbythMlRLNTJVQVdvT25DVXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcyNTUxCWZpbGU6Q29yeWx1c18yLjAuMC1hbHBoYS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMC1hbHBoYS40Ci9hc2k5MHl3aTg5WU5oYlNxTkZ6eVpBM0VnZmlGZndaa0IwNlJhOFFyMVpWeXRGM0FTQmdqODRUZEpVbjduSzIzUkRUMlRmaVNuVkhXVWtIZHRUYURnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-alpha.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mbzd5a09MRm1iT0hpYWw5dHI0VlM5YjAwTGlEdS9qRTBaUmRnUGhtcU10QXUwNWVVbUhCMlV1RzF6VnB0RllGN1h0T2tZTXFZM3BqU3lwYW5KdjMyd2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg0Njc5CWZpbGU6Q29yeWx1c18yLjAuMC1hbHBoYS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMC1hbHBoYS41CmtKWjNxTXd0YlphYUQrcUU0MHBVQlpySmxONjhhdzNtKzNrZkpoMEw3UFNiUHZpK3dqV2w1SExNN0RnMzJURVNHZHBaWjE3YzdaYzdGWXVqblZHSEFBPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-alpha.5_x64-setup.exe"
     }
   }
 }
