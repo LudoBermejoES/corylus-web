@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0-alpha.5",
-  "notes": "If LanguageTool was still running after you moved to the alpha, Corylus now stops it when it starts. It no longer takes up memory, and its folder can be removed in Settings → Language. This version is an alpha: to go back to stable, install it again from the website, then press Download in Settings → Cloud.",
-  "pub_date": "2026-12-28T18:36:30Z",
+  "version": "2.0.0-alpha.6",
+  "notes": "On the Experimental channel, Corylus now tells you about a new version when you open it. Before, you had to press Check for updates. If you turn off the automatic update check, it now stays off after a restart. If LanguageTool was still running after you moved to the alpha, Corylus now stops it when it starts. It no longer takes up memory, and its folder can be removed in Settings → Language. This version is an alpha: to go back to stable, install it again from the website, then press Download in Settings → Cloud.",
+  "pub_date": "2026-12-28T19:15:12Z",
   "platforms": {
     "experimental-darwin": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzRyc0g1eHhYbGhGSjVBcmpsNkdIRzZZN1U5b0ZrTE9IbncvQXpQV1NZSFljUDZ4UWxacnFKODRrNTMzT2ZWUGZZZGk3a2lSbmdvcHlOdnlHM3dDOUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDgyOTAyCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAtYWxwaGEuNQpsY1l3Z3hUbnBVZGR1STMxS3RGNWZlZzFidnR6dW9oVStIRjcyZkpia1VjSmppelNmY0NGZzA2SGNSNWdjYTVKazRHMEl0cnEwWkJLT2hiUFkyV1hCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-alpha.5_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzhnYlpiL3krM2xiSXJiblZVRHJrQ3c0c2RRSWd4SFY1b1hyOGNqTEhlRXpXSUdvUjhHSmRZLzI4TnRGbktwV2pockcyeHRNYWtORXplTElQeWI4RHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg1MjQ5CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAtYWxwaGEuNgpKOHVLTFNZdGxTMjVvM2l5NTMzZTVDbGtmUS9wS29IRkFCUEZ6Z21KMWloaUVJZlhWQVNQQmNwTHFMWTJmSzEyRlBXY0RSV2RGU2xCbFl1NktVeDNBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-alpha.6_aarch64.app.tar.gz"
     }
   }
 }
