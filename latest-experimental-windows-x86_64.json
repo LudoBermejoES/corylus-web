@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0-alpha.6",
-  "notes": "On the Experimental channel, Corylus now tells you about a new version when you open it. Before, you had to press Check for updates. If you turn off the automatic update check, it now stays off after a restart. If LanguageTool was still running after you moved to the alpha, Corylus now stops it when it starts. It no longer takes up memory, and its folder can be removed in Settings → Language. This version is an alpha: to go back to stable, install it again from the website, then press Download in Settings → Cloud.",
-  "pub_date": "2026-12-29T13:40:59Z",
+  "version": "2.0.0-beta.1",
+  "notes": "The next version of Corylus is now a beta, and its update channel is called Beta. If you were on Experimental, you are on Beta now and have nothing to change. Settings → General → Updates has a new Experimental channel, for a rebuild of Corylus that has only just begun; for now it gives you the same versions as Beta. Corylus has its own grammar checker for Spanish and English, which replaces LanguageTool and works offline: install it in Settings → Language. This version is a beta: to go back to stable, install it again from the website, then press Download in Settings → Cloud.",
+  "pub_date": "2026-12-29T15:12:09Z",
   "platforms": {
     "experimental-windows": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzlVQjY3bSs5Z0ZoR2dISk9xbTMxL2NpblNEK1ZqNkhQNzdxcm1ZOHRCTlNaQWFnTlhYU1Z1d0I4RXAxZUNPbWtsWGFDb3Vpa216YW9pRWR1RmpIaXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUxNjI3CWZpbGU6Q29yeWx1c18yLjAuMC1hbHBoYS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMC1hbHBoYS42CmJuNFVFSEsybWpEcW5zL1RiYjZNY2pnYUEraXlXZDh6TjNvTkRqenRLS1oxd25YZ1FDOXY2WlVWZzBHUVBmZEMvelBNWFdOZGhpZjNNOXFsSU5lc0R3PT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-alpha.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzA5S0pkcWhlRGhGWm9hekRrSG5WVUUzQVpnNXRtZlNwaFRUeHBsS0FGRjlUY281aW1YUlVhNWc5UHJUaVNaN3ZpcGNnV0E4OU1oS216UTd2eUNDcHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU3MTA0CWZpbGU6Q29yeWx1c18yLjAuMC1iZXRhLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4wLWJldGEuMQpXWW9WK2lDQlBEdDNHbHZQWGFlVlZWajlRM2JXS1RwNlh5RzRaUHMxTXZzdllQTHYrSWo3ekk1M1d2M2VjVHNiUHdpTTVlQmdZQ2lzUmN3bVQrOVRCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-beta.1_x64-setup.exe"
     }
   }
 }
