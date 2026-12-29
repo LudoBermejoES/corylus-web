@@ -181,8 +181,8 @@ STRINGS = {
         "dl_video": "Watch how to install it on a Mac",
         "dl_win": "Download for Windows",
         "dl_ver": "version",
-        "dl_experimental": "Try the experimental build ({version})",
-        "dl_experimental_note": "Experimental builds come out before the stable release and may have bugs. Corylus can't go back to an older version, so once you install one it stays until the stable release catches up.",
+        "dl_beta": "Try the beta ({version})",
+        "dl_beta_note": "Beta versions come out before the stable release and may have bugs. Corylus can't go back to an older version, so once you install one it stays until the stable release catches up.",
         "dl_mobile": (
             "Corylus already runs on iPhone, iPad and Android: the same app, opening the same "
             "project folders. I can't hand those versions out yet, because the App Store and "
@@ -453,8 +453,8 @@ STRINGS = {
         "dl_video": "Mira cómo instalarlo en un Mac",
         "dl_win": "Descargar para Windows",
         "dl_ver": "versión",
-        "dl_experimental": "Prueba la versión experimental ({version})",
-        "dl_experimental_note": "Las versiones experimentales salen antes que la estable y pueden tener fallos. Corylus no puede volver a una versión anterior: si instalas una, se queda hasta que la estable la alcance.",
+        "dl_beta": "Prueba la beta ({version})",
+        "dl_beta_note": "Las versiones beta salen antes que la estable y pueden tener fallos. Corylus no puede volver a una versión anterior: si instalas una, se queda hasta que la estable la alcance.",
         "dl_mobile": (
             "Corylus ya funciona en iPhone, iPad y Android: la misma aplicación, abriendo las "
             "mismas carpetas de proyecto. Todavía no puedo repartir esas versiones, porque la "
@@ -1018,10 +1018,10 @@ def page(t):
           {esc(t['dl_win'])} <span class="ver" data-ver-label="{esc(t['dl_ver'])}">{esc(t['dl_ver'])} {FALLBACK['win']}</span>
         </a>
       </p>
-      <p class="note experimental" id="dl-exp" hidden>
-        <a id="dl-mac-exp" href="{RELEASES_RAW}" data-platform="Mac" data-label="{esc(t['dl_experimental'])}" hidden></a>
-        <a id="dl-win-exp" href="{RELEASES_RAW}" data-platform="Windows" data-label="{esc(t['dl_experimental'])}" hidden></a>
-        <span>{esc(t['dl_experimental_note'])}</span>
+      <p class="note" id="dl-beta" hidden>
+        <a id="dl-mac-beta" href="{RELEASES_RAW}" data-platform="Mac" data-label="{esc(t['dl_beta'])}" hidden></a>
+        <a id="dl-win-beta" href="{RELEASES_RAW}" data-platform="Windows" data-label="{esc(t['dl_beta'])}" hidden></a>
+        <span>{esc(t['dl_beta_note'])}</span>
       </p>
       <p class="note">{esc(t['hero_mac_note'])} — <a href="#get">{esc(t['hero_mac_link'])}</a>.</p>
       <p class="note">{esc(t['hero_note'])}</p>

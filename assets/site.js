@@ -8,13 +8,16 @@
   "use strict";
   var RAW = "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main";
   var TARGETS = [
-    { id: "dl-mac", exp: "dl-mac-exp", manifest: "latest-darwin-aarch64.json", expManifest: "latest-experimental-darwin-aarch64.json", file: function (v) { return "Corylus_" + v + "_aarch64.dmg"; } },
-    { id: "dl-win", exp: "dl-win-exp", manifest: "latest-windows-x86_64.json", expManifest: "latest-experimental-windows-x86_64.json", file: function (v) { return "Corylus_" + v + "_x64-setup.exe"; } }
+    // The beta's manifest is the one called "experimental": installed copies read that name.
+    { id: "dl-mac", beta: "dl-mac-beta", manifest: "latest-darwin-aarch64.json", betaManifest: "latest-experimental-darwin-aarch64.json", file: function (v) { return "Corylus_" + v + "_aarch64.dmg"; } },
+    { id: "dl-win", beta: "dl-win-beta", manifest: "latest-windows-x86_64.json", betaManifest: "latest-experimental-windows-x86_64.json", file: function (v) { return "Corylus_" + v + "_x64-setup.exe"; } }
   ];
 
   function plain(m) { return !!m && typeof m.version === "string" && /^\d+\.\d+\.\d+$/.test(m.version); }
+  function beta(m) { return !!m && typeof m.version === "string" && /^\d+\.\d+\.\d+(-beta\.\d+)?$/.test(m.version); }
+  // Compares X.Y.Z only: 2.0.0-beta.4 is not newer than 2.0.0.
   function newer(a, b) {
-    var x = a.split(".").map(Number), y = b.split(".").map(Number);
+    var x = a.split("-")[0].split(".").map(Number), y = b.split("-")[0].split(".").map(Number);
     for (var i = 0; i < 3; i++) if (x[i] !== y[i]) return x[i] > y[i];
     return false;
   }
@@ -27,12 +30,12 @@
     var el = document.getElementById(t.id);
     if (!el) return;
     var stable = get(t.manifest);
-    // The experimental link shows only when that build is plain X.Y.Z and ahead
+    // The beta link shows only when that build is X.Y.Z or X.Y.Z-beta.N and ahead
     // of stable; an error or a missing manifest leaves it hidden.
-    var link = document.getElementById(t.exp), box = document.getElementById("dl-exp");
+    var link = document.getElementById(t.beta), box = document.getElementById("dl-beta");
     if (link && box) {
-      Promise.all([stable, get(t.expManifest)]).then(function (r) {
-        if (!plain(r[0]) || !plain(r[1]) || !newer(r[1].version, r[0].version)) return;
+      Promise.all([stable, get(t.betaManifest)]).then(function (r) {
+        if (!plain(r[0]) || !beta(r[1]) || !newer(r[1].version, r[0].version)) return;
         link.href = RAW + "/" + t.file(r[1].version);
         link.textContent = link.getAttribute("data-platform") + ": " +
           link.getAttribute("data-label").replace("{version}", r[1].version);
