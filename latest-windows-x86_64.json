@@ -1,11 +1,11 @@
 {
-  "version": "1.110.3",
-  "notes": "Conflicts no longer lose anything: “Keep my edits” keeps all your text, and the title, status, notes and project settings changed in another program or on another computer stay. When an agent edits a document open in the other pane, the change shows at once and you can undo it.",
-  "pub_date": "2026-12-30T20:32:28Z",
+  "version": "1.110.6",
+  "notes": "Find and replace looks inside lists, quotes and tables and keeps the format and comments of your text. Links, images and blocks inside lists are still there when you open a document again. Code and table headers can be read on a light page in a dark app.",
+  "pub_date": "2026-12-30T22:15:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzA5TllKYnZMWnQ1RVN3V0NPa0swZm1pLzVkMTIyRHJ2cUNOeVFxeklOa3c0N3l1cXZIeWNPUEwrTGhkanVSV1dGZTNveTBwQ3VsZjlTcUJ5a1FmRHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjYyMTQ1CWZpbGU6Q29yeWx1c18xLjExMC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjExMC4zCkhIcGY2WkRXbXhCNTJicGVQNXlPSGtjM2tBV1M0NHFpMHdwR2RsYlhJbDI4cHNJRUVKVnF6eUgxbmxqdlJtRkNaZkw4ZEVLNHRvb3B5NVFDMkxYdkJ3PT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.110.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mbzlib2NDUnptWjVaL2pZNW1CUzRYZjNZL0FMZTd1YVkxTll2MUw2QWZoUW5XOWJrSlRjNVNEcFVaRk15eVFpZWJyanFKRGNZbVRURWdRbURPVXdsckFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY4ODgyCWZpbGU6Q29yeWx1c18xLjExMC42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjExMC42CnFOanM1MjVvQ1NmT3VCb1JqMC84eUtVVkNPb1Y5YVhVQk9sNFpyZzZ2Y1ZIZE1Kc1F6VUxmOUUxSGxyVHUyQzArSllWbjB6RWxkL0ZuMXlFQTJES0FnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.110.6_x64-setup.exe"
     }
   }
 }
