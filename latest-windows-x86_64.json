@@ -1,11 +1,11 @@
 {
-  "version": "1.109.21",
-  "notes": "Writing while your project syncs no longer cuts the sync off or reports your own text as a conflict. Autosave waits for the sync to finish, 5 seconds at most.",
-  "pub_date": "2026-12-27T12:19:26Z",
+  "version": "1.110.2",
+  "notes": "Corylus no longer loses text in several cases: writing in the continuous view, moving or closing a tab, installing an update, and files it cannot read. If a Story Bible entry changes elsewhere while you edit it, Corylus asks which version to keep. Text that looks like Markdown stays as you wrote it when you save, import or export.",
+  "pub_date": "2026-12-30T16:20:45Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzlheDZCeE5Jd1A4TjFBZWxCVEVRVDhVOEMxbXpDdjVyb1R5NldrRndUdEhYKzdMalF4c1pTRERHV1gvTlY0MzFoTVhLdkxXM0srRGM5dW5ITWdjbWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzczOTI5CWZpbGU6Q29yeWx1c18xLjEwOS4yMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xMDkuMjEKclM3WDdxNjU1NjB6SDVEWHgyWVllKzBPd1diZ1YvNWlCeHNSNkNDR2t0emRtb1Q3V0xibDF0Mm14cllwbFJpVGF6TEZuam9ONms3dlVrdElHbWJzQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.109.21_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzlRUTE3a0xEZHNhQ1hxcHBQd2xlaXhDY1VSWjg5UndvOUdyZTRFdzlEQ2pMRUx1L0JWTHJ5VVorOGUyNmY5Vi9od0FRNitVZW81WnFqSlJVdElid1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3NTk4CWZpbGU6Q29yeWx1c18xLjExMC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjExMC4yClpRaHRkQVB2SS96b0hkajZ0R2pOL0QzSE5zNE9rb1V0SmQwNnM0OG5JU2lpOEtTdVpld1g5WS9QRFhMRnpSUlN0eDR6b2VNRHpjK053eE5VT2N3NEJBPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.110.2_x64-setup.exe"
     }
   }
 }
