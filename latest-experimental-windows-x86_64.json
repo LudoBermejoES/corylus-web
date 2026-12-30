@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0-beta.2",
-  "notes": "Corylus no longer loses text in several cases: writing in the continuous view, moving or closing a tab, installing an update, and files it cannot read. If a Story Bible entry changes elsewhere while you edit it, Corylus asks which version to keep. Text that looks like Markdown stays as you wrote it when you save, import or export. This version is a beta: to go back to stable, install it again from the website, then press Download in Settings → Cloud.",
-  "pub_date": "2026-12-30T16:48:42Z",
+  "version": "2.0.0-beta.3",
+  "notes": "Conflicts no longer lose anything: “Keep my edits” keeps all your text, and the title, status, notes and project settings changed in another program or on another computer stay. When an agent edits a document open in the other pane, the change shows at once and you can undo it. This version is a beta: to go back to stable, install it again from the website, then press Download in Settings → Cloud.",
+  "pub_date": "2026-12-30T20:32:29Z",
   "platforms": {
     "experimental-windows": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzVTM3QvNmxoRURRay9GcE54R1cwM2hWMXpxeGExc2lBVXE0dVRqaGp6REpzQWdqaDYxVm5jMFVxQjVjenYvb1J6eGpZRjRkUGpoeEdqaDdnZzh6MHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ5Mjg4CWZpbGU6Q29yeWx1c18yLjAuMC1iZXRhLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4wLWJldGEuMgpGSW45WkVNd01KU05uSjQ3WG5MV3MzRm9Hb2o5c2VMeTJodjBBVjBUcUVxQWk2b2FhVUpTYWgxM3ZuK3RpbDY3RDY5NkMyNEsxVWk1Y29uNzl0cjJDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-beta.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJxNmNSeGw1V0JhZ2N0WmJ6Rm03NVVydmdnWDlkWGp0TExTemdJaUZXNmZldzgzQjVuamVIYVlsWVBRNU95WFJ0N0pkOEVzT3FHdWpWUENzRUpub3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjYyNzE2CWZpbGU6Q29yeWx1c18yLjAuMC1iZXRhLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4wLWJldGEuMwp3YjZheEtGMTdIVFpDalhnY3VFbzNVR2N1NTBnNWZwUGlUY3g3V216NHphTTRsWmZOU3pYY0xSL1VVdXNyTElJQmdIdUZ0SEp2THNVMExqQmM0d0tCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-beta.3_x64-setup.exe"
     }
   }
 }
