@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0-beta.1",
-  "notes": "The next version of Corylus is now a beta, and its update channel is called Beta. If you were on Experimental, you are on Beta now and have nothing to change. Settings \u2192 General \u2192 Updates has a new Experimental channel, for a rebuild of Corylus that has only just begun; for now it gives you the same versions as Beta. Corylus has its own grammar checker for Spanish and English, which replaces LanguageTool and works offline: install it in Settings \u2192 Language. This version is a beta: to go back to stable, install it again from the website, then press Download in Settings \u2192 Cloud.",
-  "pub_date": "2026-12-29T14:41:38Z",
+  "version": "2.0.0-beta.2",
+  "notes": "Corylus no longer loses text in several cases: writing in the continuous view, moving or closing a tab, installing an update, and files it cannot read. If a Story Bible entry changes elsewhere while you edit it, Corylus asks which version to keep. Text that looks like Markdown stays as you wrote it when you save, import or export. This version is a beta: to go back to stable, install it again from the website, then press Download in Settings → Cloud.",
+  "pub_date": "2026-12-30T15:24:54Z",
   "platforms": {
     "experimental-darwin": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzdRcHZrZ2lRRUZlVTh5NEgxL05PRGdwdEZQWll1U1pKY1lkWG05QnJSNFdCT2NEdWZyY0dBdCtTZGFsTXNvSmNuVWZ2Tys3d3dvOHp5djRsVnRxdlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU1MjIxCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAtYmV0YS4xClhjSW5VVWIxT1k0WWNibmhvejZHUzV5OEhoMzgvREIzZmtNT2tQRUVGY21NckxiYzNIZE9qdWp4cTEzTjdxSmdvK0lTeWhEZFJ1cy8wb2d6VnhSdkJnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-beta.1_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzdKK0JPQUNQanJzam9oZk5aYityaG5wWTVPbEpuaWg3dHQ2Nkg1S045OEVwRFk5aWJYaVlISVB3Rlh6OXZBMHdIc01HSk9nUFpTQk5FcVJ1YjNGQ1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQzOTQ1CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAtYmV0YS4yCno4ZDlPVGIwR0pwNk1QZVlpMS9qOXhOZHhkQ2w5MUdyN1J6aE1MYVJwRkhqTEwwS3NZYmlESjlDQjBVTUhBcUxSbFhUZENTejZRUDNHbEJOQ1piZEJBPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-beta.2_aarch64.app.tar.gz"
     }
   }
 }
