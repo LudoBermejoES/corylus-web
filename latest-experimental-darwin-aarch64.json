@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0-beta.5",
-  "notes": "The access to your cloud is stored encrypted, and the key of the AI apps is no longer in a readable file. The assistant answers only with the open project. Restart Claude Code once after this update. If you go back to an earlier version, you will have to connect your cloud again.",
-  "pub_date": "2027-01-01T13:13:21Z",
+  "version": "2.0.0-beta.6",
+  "notes": "Compile is now Export: a screen of its own with the real pages of your book, templates for a document, a publisher or contest, a printed book and an e-book, and title page, credits, contents and cover.",
+  "pub_date": "2027-01-01T17:47:10Z",
   "platforms": {
     "experimental-darwin": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mbytac1NicjRMakRUS0JJY21rQ3ArUXNBTENEenhMejM0bUJDbzNkV2k3SjVTajczc2tHQTJWMjEzc3Era1VlNXZ6TEpVRWdubWdvTWR2ZmJ5ZlljTEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA4NTU4CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAtYmV0YS41CnRXQXRCN1pSSS9NNno1RkY3TGV6RG0zaW5JaytGZFhUUjcwaFBnUXo0UStXQlRWR3RTSlVhQmNQU2U5U2R0Z0dpT0Irc1gwTUsweDV5Q0NQZGU4NUNRPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-beta.5_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3pEOXNHNnhuM05HVXM2SnMxTGl2U0pQNDVabGF0UWdmSzRJK0tVN1VYUVBBNTdYT1NMdk5GZDcxK1N3d1E2ODl3ZEttWndkQ2R3QnFyeG92cUl1TFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI1NTYwCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAtYmV0YS42CnNZdEFnSml5R1pKK2hZbldFays5c3Vqa0o1b1hlZVdHSVZPenZXdUxOVWJ6b2kvSTRya1BmZXVtVUE1NlA3L0k3NG1IT0JGV2dhOUtSYjV6T01zVkF3PT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-beta.6_aarch64.app.tar.gz"
     }
   }
 }

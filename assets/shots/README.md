@@ -20,7 +20,7 @@ from the e2e dev build with `web/tools/shots.mjs`. The copy refers to them by id
 | `distraction-free` | Distraction-free mode over a background video (the gallery's train, `video/vehicles/train-scene-1`, mid-motion), with the HUD (width, opacity, text size, fullscreen). |
 | `ambient-sounds` | The ambient sounds mixer: presets, and a mix of Rain on Window and Campfire (paused). |
 | `snapshots` | The Snapshots tab: three snapshots and the diff of "First draft" against the current text. |
-| `compile` | The compile dialog: scope tree, status filter, format, Word / PDF / EPUB. |
+| `compile` | The Export screen on Printed book: templates, folded settings and two facing pages. |
 | `read-aloud` | Read aloud paused on the first sentence: highlighted sentence and the player bar. |
 | `comments` | A comment thread on a highlighted passage. |
 | `sync` | Settings > Cloud Sync, the provider list open (pCloud, Google Drive, Dropbox, OneDrive, Box, Amazon S3…). |
