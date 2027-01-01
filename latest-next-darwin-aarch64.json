@@ -1,0 +1,11 @@
+{
+  "version": "3.0.0-exp.1",
+  "notes": "Corylus rebuilt from the ground up, in its first version. Make a backup of your projects before you install it. Open tabs, panel widths and folded groups start from zero once. To go back, install Corylus again from the website.",
+  "pub_date": "2027-01-01T07:56:19Z",
+  "platforms": {
+    "next-darwin": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3pSUVVZWUlETVQxTFVJYUluS0Z1OWJKSFVGM25GeW00citxSjlRUnFjcWFrQklsK2xobFZXQkhjTWhKbkVUbXhmUHFHTi93b0U2SlJFSmtWWXo4eVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg5ODQzCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246My4wLjAtZXhwLjEKeklnaHJIZkxYQ01aVE9CeWtqV0QzQXpzZHc4S2NqYnNmVUZEZUQvS1BSTjVKV1BRWkZsYWVKcVRhWm5SOGJ2QmFES1JBWllvTkZ2N1ZBb1FtL1c3QkE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_3.0.0-exp.1_aarch64.app.tar.gz"
+    }
+  }
+}
