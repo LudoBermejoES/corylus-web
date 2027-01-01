@@ -1,11 +1,11 @@
 {
-  "version": "1.110.6",
-  "notes": "Find and replace looks inside lists, quotes and tables and keeps the format and comments of your text. Links, images and blocks inside lists are still there when you open a document again. Code and table headers can be read on a light page in a dark app.",
-  "pub_date": "2026-12-30T22:15:11Z",
+  "version": "1.110.27",
+  "notes": "Italics, bold and comments that touch a dash or a full stop no longer leave asterisks when you open a document again. Changes made by another program or computer are merged with yours. Backups, snapshots and exported books include the last words you typed. Moving, renaming or importing a document never writes over another.",
+  "pub_date": "2027-01-01T08:51:43Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mbzlib2NDUnptWjVaL2pZNW1CUzRYZjNZL0FMZTd1YVkxTll2MUw2QWZoUW5XOWJrSlRjNVNEcFVaRk15eVFpZWJyanFKRGNZbVRURWdRbURPVXdsckFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY4ODgyCWZpbGU6Q29yeWx1c18xLjExMC42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjExMC42CnFOanM1MjVvQ1NmT3VCb1JqMC84eUtVVkNPb1Y5YVhVQk9sNFpyZzZ2Y1ZIZE1Kc1F6VUxmOUUxSGxyVHUyQzArSllWbjB6RWxkL0ZuMXlFQTJES0FnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.110.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzlRbllBREhGMzNCcjB6eDFqdlI0Q3g5RjhWVW1kNk1Jd211UjBvS1FzcW9UanZEcEhockJNdzIwSHVaTS9Dek85L0xXTkdTeUpiVXhBc2lhMlVodndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkzMDEzCWZpbGU6Q29yeWx1c18xLjExMC4yN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xMTAuMjcKZkxDOU9SUUlWMGlMbkxTNUhxd0M5WmZMbjRpRFlBTzY5N0RrUXU5b1FtRmZMQlhydVpRcFFxWUx6Tms5emRDRGUxVlliL3h5bHRhVE9rMTBQWVJ0Q0E9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.110.27_x64-setup.exe"
     }
   }
 }
