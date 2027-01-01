@@ -1,11 +1,11 @@
 {
-  "version": "1.110.27",
-  "notes": "Italics, bold and comments that touch a dash or a full stop no longer leave asterisks when you open a document again. Changes made by another program or computer are merged with yours. Backups, snapshots and exported books include the last words you typed. Moving, renaming or importing a document never writes over another.",
-  "pub_date": "2027-01-01T07:44:07Z",
+  "version": "1.113.0",
+  "notes": "The access to your cloud is stored encrypted, and the key of the AI apps is no longer in a readable file. The assistant answers only with the open project. Restart Claude Code once after this update. If you go back to an earlier version, you will have to connect your cloud again.",
+  "pub_date": "2027-01-01T13:13:21Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzVoaDlCUnhzcnJhSWVQWFY1S0k2VU5rVUpKV2VKSk16N0xnMmhiOGFRWUlJS21TeGZ4R3pNZ3pmTWZnYmw0UzV0ajZVc2k2a2s5UEZHZ05sanFBdGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg5Mjk0CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMTAuMjcKTFp4aVE2T0FJV3JabThyaWEyREEwc1ZjY0ErcDlQKy9Cd0VZWlVya0pZN0ovR01scGhkUVppM2dTOHcvRkcrdElYemJ2R0hQM0FWTW5DYVVQZVFCRHc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.110.27_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZHa2l1TFErZXA0QS8ycmt2UWdXa25TTTVRa0QxeEphM3BYZEN3TmNHYkV2U3JienJvZ2tXSnFpNUpjZWx2by9ScytWU1VkcVM0eE15STQ5M0kxSFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA3NTYwCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246MS4xMTMuMApJK1BUNEhET0dXWGtOTkpBa21YZ2svZlh0NGRqc0Q3cjVuTmY5YlhnOC9RYlR1SEVSd2dsZDFCNFNDenZzTk5iS0JEQmJramxXT1BuMHNnbGVCTTBDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.113.0_aarch64.app.tar.gz"
     }
   }
 }

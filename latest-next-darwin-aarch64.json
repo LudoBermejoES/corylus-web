@@ -1,11 +1,11 @@
 {
-  "version": "3.0.0-exp.1",
-  "notes": "Corylus rebuilt from the ground up, in its first version. Make a backup of your projects before you install it. Open tabs, panel widths and folded groups start from zero once. To go back, install Corylus again from the website.",
-  "pub_date": "2027-01-01T07:56:19Z",
+  "version": "3.0.0-exp.2",
+  "notes": "The access to your cloud is stored encrypted, and the key of the AI apps is no longer in a readable file. The assistant answers only with the open project. Restart Claude Code once after this update. If you go back to an earlier version, you will have to connect your cloud again. To leave this channel, install Corylus again from the website.",
+  "pub_date": "2027-01-01T13:13:22Z",
   "platforms": {
     "next-darwin": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3pSUVVZWUlETVQxTFVJYUluS0Z1OWJKSFVGM25GeW00citxSjlRUnFjcWFrQklsK2xobFZXQkhjTWhKbkVUbXhmUHFHTi93b0U2SlJFSmtWWXo4eVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg5ODQzCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246My4wLjAtZXhwLjEKeklnaHJIZkxYQ01aVE9CeWtqV0QzQXpzZHc4S2NqYnNmVUZEZUQvS1BSTjVKV1BRWkZsYWVKcVRhWm5SOGJ2QmFES1JBWllvTkZ2N1ZBb1FtL1c3QkE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_3.0.0-exp.1_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzBYam4rWEZvNCtocDU4Y1RjUmxBeEYxUEhJcUVOTmpRMVAvampBTGRuZDA1VUNEeXUvc2hxQzVKUEtOM1RZSkNhblJXSzBZL0xYUThpVi90aEVUQ3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA5MTg2CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246My4wLjAtZXhwLjIKZ25iajE3U05Tb2VUSXJkV3ljRlBiRWt6MC9HNWR4WnBoUEo3VTJldGhYbC9TTzNUbUFwMkpSSDY2MXN0QnNqdXdMY0ZIUUhhRkFEaG5UM0oxWFpkQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_3.0.0-exp.2_aarch64.app.tar.gz"
     }
   }
 }
