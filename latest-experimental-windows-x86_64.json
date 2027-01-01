@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0-beta.4",
-  "notes": "Everything in 1.110.27: no loose asterisks around italics and bold, changes made outside are merged with yours, and backups and exported books include the last words you typed. The backup ZIPs in the cloud are no longer downloaded to each computer.",
-  "pub_date": "2027-01-01T09:28:43Z",
+  "version": "2.0.0-beta.5",
+  "notes": "The access to your cloud is stored encrypted, and the key of the AI apps is no longer in a readable file. The assistant answers only with the open project. Restart Claude Code once after this update. If you go back to an earlier version, you will have to connect your cloud again.",
+  "pub_date": "2027-01-01T14:22:21Z",
   "platforms": {
     "experimental-windows": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3d3cysvYmJSZDZrWmlmTHpRL1I5RThxVDE3ZlZvWnh4bEtaeVcvbmFZSEpEYS9IWGMzQkJ4OHppakRyQ2h5dmkrbEdzaFlpdGl2UGZYcG5GUksyOUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk1Njk4CWZpbGU6Q29yeWx1c18yLjAuMC1iZXRhLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4wLWJldGEuNAo3bWgrOGJEODI0QVJrRWo2dTR0RTA4UE5WWU9XekcyOCs1UHUyMG0rOGJYb2ZkamZUZlFPVWZaL0VxaXRrQjAxckNhbkQ1bmhXYjNaNG45ME5VeFFBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-beta.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzFVeENRNTE2YzFRT0RhUnA5K3liMVd1OW5wNkVIL1VaNnhydGt0YzIza1RqN3haN29tWTVSa25KM0pQVHNSaG54YU1SL2RwaFc2Y2R0NTVySHNNT1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODEyNTQ5CWZpbGU6Q29yeWx1c18yLjAuMC1iZXRhLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4wLWJldGEuNQpORXBOWFlxTDRsTnRCRVprMENFcFRzTTc3bGpadDUxQ0NlUnh3ejh3OERqYU9UY1h2ckp4NVdDRjVpYTZnWGlxaEJkYXJUUFhGUTYxZE51VEtHdDZBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-beta.5_x64-setup.exe"
     }
   }
 }

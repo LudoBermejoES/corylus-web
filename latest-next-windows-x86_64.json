@@ -1,0 +1,11 @@
+{
+  "version": "3.0.0-exp.2",
+  "notes": "The access to your cloud is stored encrypted, and the key of the AI apps is no longer in a readable file. The assistant answers only with the open project. Restart Claude Code once after this update. If you go back to an earlier version, you will have to connect your cloud again. To leave this channel, install Corylus again from the website.",
+  "pub_date": "2027-01-01T14:21:51Z",
+  "platforms": {
+    "next-windows": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mbzg1U29tNUlKR2FtWUdXM05DNEJVSGtjNEJIVjRkUFozaTFObFdIbHR4RWI3TWFuSTZPWFlsM1dkV1d0U2FhYWYvYkFIVnh5L2RwOTVzdFNtZEF4cEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODEzMjgyCWZpbGU6Q29yeWx1c18zLjAuMC1leHAuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246My4wLjAtZXhwLjIKWVM2U05EeGc3d2E1S3R2M21qT2I2RUdpYTVRc1I0dS9JanVjTzNzQnJTWnIzYmxlRVJKWGZvQUFkbTRQRDdyMlFYRTBKQ1UxRFRmWnA0SWFmc2R3RGc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_3.0.0-exp.2_x64-setup.exe"
+    }
+  }
+}
