@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0-beta.8",
-  "notes": "The titles and synopses of the story bible with quotes or line breaks are read correctly.",
-  "pub_date": "2027-01-02T12:14:16Z",
+  "version": "2.0.0-beta.9",
+  "notes": "Corylus offers to install the new grammar checker and delete LanguageTool, if you still have its files.",
+  "pub_date": "2027-01-02T14:37:32Z",
   "platforms": {
     "experimental-darwin": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mby9ZLzZoVjlXaE1VbDUzWnRTYVhhcEFjWG5hbWMxNG5sNVJKVEtiUExhc01SZkU0bGVnMGVzMUxjWGp1UjBsVjIwcWxPYkR3blpQMDM1K0ZVdFVVcXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODkxOTMzCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAtYmV0YS44CjF3WEVTR1h3UDQzK0VSWDd5a3Q5ZG1sRTJpN3AvSi9KbkxncWhqeFE1em5jSGowRlpMNm5aOERia096bzhjemw4dWNucFRvWU10NjUvRkY3Y2UrVEFBPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-beta.8_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzlvYjZ1aHBiT2hMOUZ5ZFZSWDFZWkNMdVVkQy9LK05hSXh1UkdCVW5CSkhMcWYrNDkvWGV4YXM0a0h1Rit2VzkyNGN4dENISXJPVjExeU9VUjVWMFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTAwNjA2CWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAtYmV0YS45CkFzaCtHRWFoTHZyL2wvUFNMSWEwTm5JbWVJbHdlSzBvUkN3MHhtRXhXZmlkaE45NnA3OHlnNWpxdnMwZzNpQmJtbjlVYVViR2xPZVhDMlZsczJNUERBPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-beta.9_aarch64.app.tar.gz"
     }
   }
 }
