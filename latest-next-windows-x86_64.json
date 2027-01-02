@@ -1,11 +1,11 @@
 {
-  "version": "3.0.0-exp.4",
-  "notes": "The drop-down lists in Settings and other dialogs can be seen again. On a Mac, an assistant installed from scratch now starts its model, and an installation with this fault repairs itself. Quitting Corylus also closes the assistant's engine.",
-  "pub_date": "2027-01-02T08:31:47Z",
+  "version": "3.0.0-exp.5",
+  "notes": "Find and replace in the whole manuscript, divide and join documents, compare a version on the page, and see the names of the story bible or only the dialogue in the text. A project opens where you left it.",
+  "pub_date": "2027-01-02T14:32:11Z",
   "platforms": {
     "next-windows": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzFkaWtkc1B5MUtpV1hqQ0M2RWZZWmNUNFROc1E5eHZNSU56dEVRODFYMzNrUUtCK0tTei9FeTRZNlFrSTdaZ3pZZFdnZE05bnBBUHMyS002eVhGb2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc4NjgxCWZpbGU6Q29yeWx1c18zLjAuMC1leHAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246My4wLjAtZXhwLjQKdVZhb2tuVHg3bjYrL09LbEFVNTU4bEVBcFlKclZxZm1MdExlRW1jbUl2R1dvcG1DTGo0S1lTSC9ZYnBWM3lXVk9NWDhndTIzR210ak1XQlFHaUhvQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_3.0.0-exp.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3lrUEU5VnJjdkhMc1lMbWptbjBBS0dKWElXWUVabmRHemx1UGF6Zy94Y3JkbzJWTjh1NjlISmVrZWRrNDZ5NHk3dVpiUnhER0tqMEF2bWZYVGJQencwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTAwMzAzCWZpbGU6Q29yeWx1c18zLjAuMC1leHAuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246My4wLjAtZXhwLjUKNWVHTE84QmlIdWVSNGF5cXlUdWxHQnd2V1ZtWERJb0ZXVVdIbmRnMGM5cE5BeVpINFhkQ09XSm9EMzF2OUZrNTg4cENZQTBHSXJ6S1RCNkhmK0dGQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_3.0.0-exp.5_x64-setup.exe"
     }
   }
 }
