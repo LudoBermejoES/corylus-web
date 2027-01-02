@@ -1,11 +1,11 @@
 {
-  "version": "1.115.2",
-  "notes": "Compile is now Export: a screen of its own with the real pages of your book, templates for a document, a publisher or contest, a printed book and an e-book, and title page, credits, contents and cover.",
-  "pub_date": "2027-01-01T18:45:44Z",
+  "version": "1.115.4",
+  "notes": "On a Mac, an assistant installed from scratch now starts its model, and an installation with this fault repairs itself. Quitting Corylus also closes the assistant's engine.",
+  "pub_date": "2027-01-02T07:49:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3lrN3pRZlhiK1Z6SU9KSWRYQjFxd2lqWVduVWtYbEg2aHZvMjl3RnFNMTBDbSsydFBpbmtsZWdmdFBZOHBlRCt6ckJWYTFicXVsR3gwK240TlRaalFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI4NzE0CWZpbGU6Q29yeWx1c18xLjExNS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjExNS4yCllxd2RLOWZjQ3pVTk95Z1pjeEN1WGpUMjQzT1M1a09sckJEei9pdXZidlpFRlFXeEUyd0dPeEdUL000a05rRUpna2pIbmlud3oxeDhHUVArck5KM0RRPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.115.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZDaGxZa3BNdzI4ZzVLelJyZmtXWTl2S3FGemlEc1ZiUngrelJJR2E3ZUNqRGVTMzJEcGhlM3hhMndEanNHd1k3ZGtrV2laTnlKSWozNVFsSGdzQWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc1NjYyCWZpbGU6Q29yeWx1c18xLjExNS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjExNS40CjMzUUdUQU9vUjhOY0tIWjdmdWZQMnJUaUNTdjZ5d1MwamMwblpEK090MVYyeFJJOTlvb3hzcHYxK0R0YzZjZVRySjB6b2FGUWNaR0hYaHV1RlpPUEJ3PT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_1.115.4_x64-setup.exe"
     }
   }
 }
