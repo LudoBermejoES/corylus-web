@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0-beta.7",
-  "notes": "On a Mac, an assistant installed from scratch now starts its model, and an installation with this fault repairs itself. Quitting Corylus also closes the assistant's engine.",
-  "pub_date": "2027-01-02T07:09:07Z",
+  "version": "2.0.0-beta.8",
+  "notes": "The titles and synopses of the story bible with quotes or line breaks are read correctly.",
+  "pub_date": "2027-01-02T12:14:16Z",
   "platforms": {
     "experimental-darwin": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzQwKytZZUpDcTEza1hoVS9Rc3dKSVprSWNuRDcreUdkQkxGSldXNVJuN2VLb2hlWkdSY09qdUNkZ0JBYmE5bU5xTEtXVzcrdjE4M0xtZ1dsWUpJUFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODczMjkxCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAtYmV0YS43CjJRU0tLZWMwZWxudGtzN1ZOeXFrR282MEMxanZUbWFlRjh4Rk5HVkMvNFpTMUNySGwyTk5tbU5SbGZ5YWNhUGN6TFBrL0pYbVNTVmI3Y0lMWWVwWEFnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-beta.7_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mby9ZLzZoVjlXaE1VbDUzWnRTYVhhcEFjWG5hbWMxNG5sNVJKVEtiUExhc01SZkU0bGVnMGVzMUxjWGp1UjBsVjIwcWxPYkR3blpQMDM1K0ZVdFVVcXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODkxOTMzCWZpbGU6Q29yeWx1cy5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAtYmV0YS44CjF3WEVTR1h3UDQzK0VSWDd5a3Q5ZG1sRTJpN3AvSi9KbkxncWhqeFE1em5jSGowRlpMNm5aOERia096bzhjemw4dWNucFRvWU10NjUvRkY3Y2UrVEFBPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/corylus-releases/main/Corylus_2.0.0-beta.8_aarch64.app.tar.gz"
     }
   }
 }
